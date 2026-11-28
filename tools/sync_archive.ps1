@@ -1,4 +1,5 @@
-# 维护者用：把梦天语活档案（中文文件名）同步进 skills/nakthu-translate/archive/ 快照（ASCII 文件名）。
+﻿# 维护者用：把梦天语活档案（中文文件名）同步进 skills/nakthu-translate/archive/ 快照（ASCII 文件名）。
+# 注：含中文弯引号的键用单引号；PowerShell 把 “ ” 当作双引号。
 # 快照用 ASCII 名，是因为 Claude Chat 的 skill 上传不接受含中文的 zip 路径。
 # 用法：powershell -ExecutionPolicy Bypass -File .\tools\sync_archive.ps1 -Source "F:\金盘\Nakthu"
 param(
@@ -26,7 +27,7 @@ $map = [ordered]@{
   "_zhihu\遇到_梦天语译.md"                             = "_zhihu\yudao_nakthu.md"
   "_zhihu\至圣先师歌_梦天语译.md"                       = "_zhihu\zhishengxianshi-ge_nakthu.md"
   "_zhihu\梦天语哲理句辑.md"                            = "_zhihu\aphorisms.md"
-  "_zhihu\梦天语（Nakthu）文体介绍之“浮艳风”.md"       = "_zhihu\fuyan-style.md"
+  '_zhihu\梦天语（Nakthu）文体介绍之“浮艳风”.md'       = "_zhihu\fuyan-style.md"
 }
 foreach ($k in $map.Keys) {
   $from = Join-Path $lang $k
