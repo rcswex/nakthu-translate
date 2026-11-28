@@ -292,7 +292,7 @@ skills/nakthu-translate/
     grammar-card.md            语法速查卡（以词法手册为准）
     output-formats.md          三种模式与新铸词列表的模板
   scripts/nakthu_lex.py        查词 / 校验 / 登记新铸词 / 登记缺词
-  data/backfill-glosses.md         37 枚回补词（词典正文未收）的释义索引
+  data/backfill-glosses.md         31 枚回补词（词典正文未收）的释义索引
   archive/                     内置梦天语档案快照（词法手册、词典、主书、汇编……）
 tools/sync_archive.ps1         维护者用：从活档案刷新快照
 tools/build_zip.py             打出 dist/nakthu-translate.zip，供 Claude Chat 上传
