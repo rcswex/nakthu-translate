@@ -17,7 +17,7 @@
 
 - **A syllable is a grid point with four slots** — onset, nucleus, coda, tone. Words are read, not memorised: the slots encode texture, reachability, duration and operation.
 - **Vowels run on two axes** (reachable / not, specified / not); length adds only "non-termination".
-- **Evidentiality is obligatory.** An assertion must say how you know it (`-i:` seen, `-e:` heard, `-u:` felt, `-ei` hearsay …).
+- **Evidence on demand.** An assertion can always be asked how you know it, and says so up front where it matters (`-i:` seen, `-e:` heard, `-u:` felt, `-ei` hearsay …).
 - **Words never translate word-for-word, but always translate.** Paths differ; landing points are shared.
 
 This skill is a translator's workbench for that language. It makes Claude work the way the project's own translators do: read the archive, find the *landing point* of each word, choose a register, assemble short paths, check every form against the lexicon, and report honestly what was lost.
@@ -169,7 +169,7 @@ install.ps1 · install.sh       local installers
 
 - **一格一音节，四个槽**：起首、韵核、韵尾、声调。词是读出来的，不是背出来的；
 - **元音走两根轴**（够得着／够不着，指定／不指定），长音只加「不终止」；
-- **断言必须作证**：说一句话，要说出你怎么知道的（`-i:` 亲眼、`-e:` 亲耳、`-u:` 亲身、`-ei` 传闻……）；
+- **断言要交代得出来路**：要紧处当场说出你怎么知道的，没标的随时可以被要到（`-i:` 亲眼、`-e:` 亲耳、`-u:` 亲身、`-ei` 传闻……）；
 - **词永远不能逐词对译，永远可以被译出**：路径无一相同，落点是共享的。
 
 本 skill 是这门语言的**译者工作台**：让 Claude 像项目自己的译者那样工作——先读档案，认每个词的**落点**，定文体，配短弯，逐词查词典，最后诚实交代丢了什么。

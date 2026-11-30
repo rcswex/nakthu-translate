@@ -4,7 +4,7 @@
 This directory is the **self-contained snapshot of the Nakthu archive** bundled with the skill.
 
 - 快照日期 / Snapshot: 2026-11-29
-- 来源 / Source: 创制者的活档案 `language/`（词典 962 条口径：分级词典正文 931 条 ＋ 词账余 31 枚回补）
+- 来源 / Source: 创制者的活档案 `language/`（词典 999 条：两部词典正文各 999 条，回补已清零）
 - 项目主页 / Project site: <https://rcswex.github.io/nakthu/>
 
 | 文件 | 内容 |

@@ -82,9 +82,9 @@ CLITIC_ZERO = {
     # 信息结构 五短五长
     "əe", "ie", "ue", "eə", "eu", "əe:", "ie:", "ue:", "eə:", "eu:",
     # 其他附着
-    "və", "ʃroθ", "nəm", "v", "w",
+    "və", "ʃroθ", "nəm", "v", "w", "də",
 }
-CLITIC_BASES = {"nəm", "lə"}  # 循格、过程小词：载调形都算
+CLITIC_BASES = {"nəm", "lə", "vlə", "zə", "tə"}  # 循格与过程、相互、能力、程度四族小词：载调形都算
 
 
 def nfd(s: str) -> str:
@@ -153,7 +153,7 @@ class Lex:
         self.loaded = []
         self._load_dict(find_file(self.lang, GRADED), "分级", graded=True)
         self._load_dict(find_file(self.lang, DICT), "词典", graded=False)
-        # 回补词义补遗：37 枚在册而词典正文未收的词，先于词账占位载入，lookup 才查得到释义
+        # 回补词义补遗：2026-11-29 回补已全部落进词典正文，本文件现为空表；保留载入，备日后再有「在册而正文未收」的词
         self._load_dict(SUPPLEMENT, "补遗", graded=True)
         self._load_ledger(find_file(self.lang, LEDGER))
         self._load_coin_list(self.coin_path)
@@ -201,7 +201,7 @@ class Lex:
                 lv = int(m.group(1))
                 for f in re.findall(r"`([^`]+)`", line):
                     if key(f) not in self.entries:
-                        self._add(f, lv, "词账·回补", "（37 枚回补之一；词典正文未收，释义见主书/词账）")
+                        self._add(f, lv, "词账·回补", "（回补之一；若词典正文未收，释义见主书/词账）")
 
     def _load_coin_list(self, path: Path):
         if not path.exists():
