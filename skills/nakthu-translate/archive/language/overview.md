@@ -40,7 +40,7 @@
 | Morphology: one syllable = one grid point, four slots | 形态：**一格一音节**，一个音节四个槽 |
 | Combination: compound, register prefix, zero-tone clitic | 组合：**复合 · 语域前缀 · 零调附着**，**没有第四种** |
 | Signature: every assertion can be asked for its source; evidentials mark it where it matters | 特点：**断言要交代得出来路** |
-| Lexicon: **1001 headwords**, graded in ten levels | 词库：**1001 条**，分十级 |
+| Lexicon: **1012 headwords**, graded in ten levels | 词库：**1012 条**，分十级 |
 
 ### English narration
 
@@ -212,7 +212,7 @@ Below: numbers, the grid, the two axes, the six tones, the three joins, the `/a/
 
 **复合的中心语一律在末位**,`lə̄s-hə̄k`（水-壳）是一条船，不是一壳水。
 
-**另有一道横，不是连字符。**两边留空的长横 ` — ` 不接音节，**它是句子一级的记号**，只有两个用处：**报数的框架界**（位数前置是一份校验位，必须与内容可听地分开,那不是修辞，是信道规程）与**悬置**（标一次空的悬置）。**认它只有一条：连字符两边不留空，这一道两边留空。**
+**另有一道横，不是连字符。**两边留空的长横 ` — ` 不接音节，**它是句子一级的记号**，只有两个用处：**报数的框架界**（位数前置是一份校验位，必须与内容可听地分开,那不是修辞，是信道规程）与**悬置**（标一次空的悬置）。汉语用冒号把一样东西托出来的地方，本语用长横加引号 ` — « … »`，下文颂诗体样本的末行就是这个式样；那也是悬置，不是第三种用处。**认它只有一条：连字符两边不留空，这一道两边留空。**
 
 ---
 
@@ -681,7 +681,7 @@ towards one another in a spirit of brotherhood.
 
 ## 卷末
 
-**四个槽。六个调。三种接法。1001 条词。**
+**四个槽。六个调。三种接法。1012 条词。**
 
 **一门语言从一个空着的元音格点开始，用十万年做出第一级，用一百年做完其余九级，然后造船离开。**
 
@@ -691,6 +691,6 @@ towards one another in a spirit of brotherhood.
 ---
 
 **创制**　陈文戈（Wenge CHEN）
-**依据**　《梦天语：一门旨在加速人类进步的造语》主书 v1.5 · 《文学与翻译汇编【上册】》· 《梦天语词典》· 《梦天语分级词典》第三版（1001 条）
+**依据**　《梦天语：一门旨在加速人类进步的造语》主书 v1.5 · 《文学与翻译汇编【上册】》· 《梦天语词典》· 《梦天语分级词典》第三版（1012 条）
 **宣言底本**　联合国《世界人权宣言》第一条
 **编排参照**　ILoveLanguages! 的语言展示栏目
