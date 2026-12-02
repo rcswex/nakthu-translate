@@ -40,7 +40,7 @@
 | Morphology: one syllable = one grid point, four slots | 形态：**一格一音节**，一个音节四个槽 |
 | Combination: compound, register prefix, zero-tone clitic | 组合：**复合 · 语域前缀 · 零调附着**，**没有第四种** |
 | Signature: every assertion can be asked for its source; evidentials mark it where it matters | 特点：**断言要交代得出来路** |
-| Lexicon: **1012 headwords**, graded in ten levels | 词库：**1012 条**，分十级 |
+| Lexicon: **1026 headwords**, graded in ten levels | 词库：**1026 条**，分十级 |
 
 ### English narration
 
@@ -274,6 +274,8 @@ kə̄l-nə̄k（父）→ kāl-nə̄k（男）→ kāl-nāk（男性）
 > **这个文明对初次见面的人说的第一句话，是它那门把注意力放在人身上的宗教的乳名。**
 
 **而位置管时序**：句首是预告，句末是追认。一旦声明，**全段的语域就锁死了**。
+
+**这副骨架还换得了韵核，换出三个域形，语法上仍只有一个循格**：`X-nem` 是像 X，只到表面，不问里子；`X-nam` 是当 X、作为 X，字面地占那一格；`X-na:m` 是说成是 X，暗喻与象征。四层简称**循、像、当、喻**。
 
 ---
 
@@ -681,7 +683,7 @@ towards one another in a spirit of brotherhood.
 
 ## 卷末
 
-**四个槽。六个调。三种接法。1012 条词。**
+**四个槽。六个调。三种接法。1026 条词。**
 
 **一门语言从一个空着的元音格点开始，用十万年做出第一级，用一百年做完其余九级，然后造船离开。**
 
@@ -691,6 +693,6 @@ towards one another in a spirit of brotherhood.
 ---
 
 **创制**　陈文戈（Wenge CHEN）
-**依据**　《梦天语：一门旨在加速人类进步的造语》主书 v1.5 · 《文学与翻译汇编【上册】》· 《梦天语词典》· 《梦天语分级词典》第三版（1012 条）
+**依据**　《梦天语：一门旨在加速人类进步的造语》主书 v1.5 · 《文学与翻译汇编【上册】》· 《梦天语词典》· 《梦天语分级词典》第三版（1026 条）
 **宣言底本**　联合国《世界人权宣言》第一条
 **编排参照**　ILoveLanguages! 的语言展示栏目
