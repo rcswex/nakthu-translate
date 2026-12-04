@@ -6,7 +6,7 @@ nakthu_lex.py - 梦天语译写辅助（仅标准库）
 子命令
   where                         显示解析到的档案路径
   lookup <词形或汉字> [...]      查词：按转写词形（忽略调符也行）或按汉义；--all 连释义正文里的提及也列出
-  check  <文件|->               校验一段梦天语转写：词形是否在册、一格一音节、冒号误用、临时词占比
+  check  <文件|->               校验一段梦天语转写：词形是否在册、一格一音节、冒号误用、复合长度、小词叠放、临时词占比
   coin   --form ... --gloss ... 把新铸 ✧ 词登记到 _temp/新铸词列表.md（先查撞形；--kind 限五类）
   gap    --zh ... --handled ... 把词典里查不到的汉义登记到 _temp/缺词候选.md（给词典编委）
 
@@ -82,9 +82,13 @@ CLITIC_ZERO = {
     # 信息结构 五短五长
     "əe", "ie", "ue", "eə", "eu", "əe:", "ie:", "ue:", "eə:", "eu:",
     # 其他附着
-    "və", "ʃroθ", "nəm", "nem", "nam", "na:m", "v", "w", "də",
+    "və", "ʃroθ", "nəm", "nem", "nam", "na:m", "num", "nim", "v", "w", "də",
 }
-CLITIC_BASES = {"nəm", "nem", "nam", "na:m", "lə", "vlə", "zə", "tə", "ʃə"}  # 循格（本形与三个域形）与过程、相互、能力、程度、虚拟五族小词：载调形都算
+# 循格（本形与三个域形）与过程、相互、能力、程度、虚拟、重复、延续、受八族小词：载调形都算。
+# 循格确指的两格 -num（从）、-nim（第）只有零调形，在 CLITIC_ZERO 里，不进这一张
+CLITIC_BASES = {"nəm", "nem", "nam", "na:m", "lə", "vlə", "zə", "tə", "ʃə", "rə", "sə", "hə"}
+# 界标：挂在整个成分上（数、时间、处所的区间、一列东西的首尾），不计入内容段，只进总段
+BOUNDARY = {unicodedata.normalize("NFD", x) for x in ("rīŋ", "rūŋ")}
 
 
 def nfd(s: str) -> str:
@@ -219,6 +223,11 @@ class Lex:
     def known(self, form):
         return key(form) in self.entries
 
+    def coined_only(self, form):
+        """只在 ✧ 账上（词账、新铸词列表）、词典没有收的形。"""
+        k = key(form)
+        return k in self.coined and all(e["src"].endswith("✧") for e in self.entries.get(k, []))
+
     def variants(self, form):
         return sorted(self.by_base.get(base(key(form)), set()))
 
@@ -284,14 +293,18 @@ def cmd_lookup(args):
 # ---------------------------------------------------------------- check
 def is_clitic(lex: Lex, part: str) -> bool:
     k = key(part)
-    return k in CLITIC_ZERO or base(k) in CLITIC_BASES or ("-" + k) in lex.entries
+    return k in CLITIC_ZERO or k in BOUNDARY or base(k) in CLITIC_BASES or ("-" + k) in lex.entries
 
 
 # 复合的三条上限（词法手册四 · 6、二 · 7）：常规线之内随便用，过了常规线要有名目，硬上限之外一律拆
 CONTENT_NORM, CONTENT_MAX = 3, 4    # 内容段：载调的词根
 TOTAL_NORM, TOTAL_MAX = 5, 6        # 整串：连限定前位、语域前缀、载调小词、零调后附一起数
 PARTICLE_NORM, PARTICLE_MAX = 2, 3  # 载调小词（循格的载调形算在内）
-PARTICLE_TRIPLE = ["vlə", "zə", "ʃə"]  # 三连只有互—能—虚一种次序
+# 叠放的四层，由里到外；同层二取一。程度小词 -tə 挂性质词，不进这张表
+PARTICLE_LAYER = {"vlə": 1, "hə": 1, "rə": 2, "sə": 2, "lə": 3, "zə": 3, "ʃə": 4}
+PARTICLE_NAME = {"vlə": "相互", "hə": "受", "rə": "重复", "sə": "延续", "lə": "过程", "zə": "能力", "ʃə": "虚拟"}
+PARTICLE_ORDER = "由里到外：相互 -vlə 或受 -hə，重复 -rə 或延续 -sə，过程 -lə 或能力 -zə，虚拟 -ʃə；同层二取一，虚拟不与过程相叠"
+PROVISIONAL_LINE = 20               # 临时词占全篇词符的健康线（%）；实义的 CCV 动词不计入
 DENSITY_LINE = 30                   # 复合词符占全篇词符的参考线（%），只作自查
 DETERMINERS = {unicodedata.normalize("NFD", x) for x in ("nā", "nī", "sə̀k", "mām", "dīk", "dūk", "wā")}
 
@@ -303,7 +316,7 @@ def has_tone(part: str) -> bool:
 def count_segments(lex: Lex, parts):
     """一个连字符串里各段分类。返回 (内容段数, 总段数, 载调小词的骨架列表)。
 
-    限定前位（人称词、指示词、wā，连写在最前）、语域前缀、载调小词、零调后附都不计入内容段，只进总段。
+    限定前位（人称词、指示词、wā，连写在最前）、语域前缀、载调小词、零调后附、界标都不计入内容段，只进总段。
     """
     n, content, toned, lead = len(parts), 0, [], True
     for i, p in enumerate(parts):
@@ -314,6 +327,8 @@ def count_segments(lex: Lex, parts):
         if i < n - 1 and not has_tone(p) and (k + "-") in lex.entries:
             continue  # 语域前缀
         if i > 0:
+            if k in BOUNDARY:
+                continue
             b = base(k)
             if b in CLITIC_BASES and has_tone(p):
                 toned.append(b)
@@ -322,6 +337,37 @@ def count_segments(lex: Lex, parts):
                 continue
         content += 1
     return content, n, toned
+
+
+def stacking_errors(toned):
+    """载调小词的叠放次序：四层由里到外，同层不叠，虚拟不与过程相叠。返回说明列表，合规则为空。"""
+    seq = [b for b in toned if b in PARTICLE_LAYER]
+    errs = []
+    for a, b in zip(seq, seq[1:]):
+        la, lb = PARTICLE_LAYER[a], PARTICLE_LAYER[b]
+        if a == b:
+            errs.append(f"{PARTICLE_NAME[a]}小词 -{a} 叠了两枚")
+        elif la == lb:
+            errs.append(f"{PARTICLE_NAME[a]} -{a} 与{PARTICLE_NAME[b]} -{b} 同层，二取一，不相叠")
+        elif la > lb:
+            errs.append(f"{PARTICLE_NAME[a]} -{a} 不在{PARTICLE_NAME[b]} -{b} 之前")
+    if "lə" in seq and "ʃə" in seq:
+        errs.append("虚拟 -ʃə 不与过程 -lə 相叠")
+    if errs:
+        errs.append(PARTICLE_ORDER)
+    return errs
+
+
+def is_ccv_verb(lex: Lex, form: str) -> bool:
+    """CCV 动词的形：起首成簇、单元音、无韵尾；连同挂 -w（减弱）、-v（说成性质）的派生形（去掉 w、v 之后的 CCV 须在册）。
+
+    只凭形认。是不是实义的动作，脚本判不了。
+    """
+    b = base(key(form))
+    m = re.fullmatch(r"([^aeiouə:\-]{2,}[aeiouə]:?)([wv]?)", b.replace("'", "").replace("ʼ", ""))
+    if not m:
+        return False
+    return not m.group(2) or bool(lex.by_base.get(b[:-1]))
 
 
 def classify_part(lex: Lex, part: str, idx: int, attached: bool):
@@ -398,13 +444,13 @@ def cmd_check(args):
                     over.append(f"整串 {n_total} 段，过了上限 {TOTAL_MAX}")
                 elif n_total > TOTAL_NORM:
                     near.append(f"整串 {n_total} 段：只有内容四段的串才到六")
+                stack = stacking_errors(toned)
                 if len(toned) > PARTICLE_MAX:
                     bad_particles.append(f"载调小词 {len(toned)} 枚，过了上限 {PARTICLE_MAX}")
-                elif len(toned) > PARTICLE_NORM:
-                    if toned == PARTICLE_TRIPLE:
-                        near.append("载调小词三连（互—能—虚）：语法的极限，在校记里注一句")
-                    else:
-                        bad_particles.append("载调小词三连只有互—能—虚一种次序（-vlə-zə-ʃə）")
+                elif len(toned) > PARTICLE_NORM and not stack:
+                    near.append(f"载调小词 {len(toned)} 枚：到了上限，在校记里注一句")
+                if stack:
+                    bad_particles.append("小词叠放：" + "；".join(stack))
                 if over and registered:
                     near.append("；".join(over) + "（已登记的旧形，不作先例）")
                     over = []
@@ -412,13 +458,13 @@ def cmd_check(args):
                     problems.append((ln, tok, "；".join(over + bad_particles)))
                 if near:
                     long_forms.append((ln, tok, "；".join(near)))
-            if whole in lex.entries:
-                continue
-            if whole in lex.coined:
+            if lex.coined_only(whole):  # ✧ 也载入了 entries，先认它，不然数不到
                 coined_used[whole] = ln
                 continue
+            if whole in lex.entries:
+                continue
             if len(stem) < len(parts) and (skey in lex.entries or skey in lex.coined):
-                if skey in lex.coined:
+                if lex.coined_only(skey):
                     coined_used[skey] = ln
                 continue
             statuses = [classify_part(lex, p, i, attached) for i, p in enumerate(stem)]
@@ -466,11 +512,16 @@ def cmd_check(args):
     block(f"◆ 过了常规线的长串（内容段 {CONTENT_NORM}、整串 {TOTAL_NORM}、载调小词 {PARTICLE_NORM}），要有名目", uniq_l, lambda r: f"L{r[0]}  {r[1]}  —  {r[2]}")
     print(f"✧ 已登记临时词在本稿中出现：{len(coined_used)} 枚" + ("：" + "、".join(coined_used) if coined_used else ""))
     if content_tokens:
-        n_c, n_p = len(coined_used), len(uniq)
+        # 实义的 CCV 动词（连同 -w、-v 派生形）不计入临时词的线
+        ccv = [k for k in coined_used if is_ccv_verb(lex, k)]
+        n_c, n_p = len(coined_used) - len(ccv), len(uniq)
+        if ccv:
+            print(f"  其中 CCV 动词 {len(ccv)} 枚不计入临时词的线：{'、'.join(ccv)}"
+                  "（须是实义的动作；语法意思不铸成 CCV，这一点脚本判不了）")
         if content_tokens >= SHORT_TEXT:
             ratio = 100 * (n_c + n_p) / content_tokens
-            flag = "  ← 超过 5%，须重配弯，少铸" if ratio > 5 else ""
-            print(f"临时词占词符：≤{ratio:.1f}%（上限估计，含待判复合；健康线 5%）{flag}")
+            flag = f"  ← 超过 {PROVISIONAL_LINE}%，须重配弯，少铸" if ratio > PROVISIONAL_LINE else ""
+            print(f"临时词占词符：≤{ratio:.1f}%（上限估计，含待判复合；健康线 {PROVISIONAL_LINE}%，CCV 动词不计入）{flag}")
         else:
             # 短文（< SHORT_TEXT 词符）：一枚就越线，百分比没有意义，改用绝对数
             flag = f"  ← 超过 {SHORT_CAP} 枚，须重配弯" if n_c > SHORT_CAP else ""
@@ -479,7 +530,7 @@ def cmd_check(args):
         density = 100 * compound_tokens / content_tokens
         flag = f"  ← 过了 {DENSITY_LINE}% 的参考线：回头看哪些可以换成单词根，哪些可以摊开说" if density > DENSITY_LINE and content_tokens >= SHORT_TEXT else ""
         print(f"复合词符（内容两段以上）占词符：{density:.1f}%（参考线 {DENSITY_LINE}%，只作自查；诗题、术语密的文章天然偏高）{flag}")
-    print("\n注：本脚本只核词形、一格一音节与复合的长度；座架位置、否定位置、判据辖域、事化等语法须人工对照词法手册。")
+    print("\n注：本脚本只核词形、一格一音节、复合的长度与小词的叠放次序；座架位置、否定位置、判据辖域、事化等语法须人工对照词法手册。")
 
 
 # ---------------------------------------------------------------- coin

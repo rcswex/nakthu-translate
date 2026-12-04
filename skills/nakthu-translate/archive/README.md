@@ -3,8 +3,8 @@
 本目录是 `nakthu-translate` 自带的**梦天语档案快照**，让 skill 自足，不依赖外部文件。
 This directory is the **self-contained snapshot of the Nakthu archive** bundled with the skill.
 
-- 快照日期 / Snapshot: 2026-12-03
-- 来源 / Source: 创制者的活档案 `language/`（词典 1031 条：两部词典正文各 1031 条，回补已清零）
+- 快照日期 / Snapshot: 2026-12-04
+- 来源 / Source: 创制者的活档案 `language/`（词典 1062 条：两部词典正文各 1062 条，回补已清零）
 - 项目主页 / Project site: <https://rcswex.github.io/nakthu/>
 
 | 文件 | 内容 |
