@@ -37,7 +37,7 @@ Also included:
 - **Translation craft** distilled from the project's *Literature & Translation Compendium*: two laws of translation, the four-step method, the five prohibitions, "keep the image", reduplication rules, the "never say *unsayable*" discipline, a loss ledger.
 - **`scripts/nakthu_lex.py`** (stdlib-only Python):
   - `lookup` — find a form or a Chinese gloss in the lexicons;
-  - `check` — verify that every form is attested, one syllable per hyphen-unit, and that provisional words stay under 5 %;
+  - `check` — verify that every form is attested, one syllable per hyphen-unit, that compounds stay within the length limits (content segments 3, at most 4; whole string 5, at most 6; toned particles 2, at most 3), and that provisional words stay under 5 %;
   - `coin` — register newly coined **✧ words** into `_temp/新铸词列表.md` (rejects collisions and same-form/different-sense clashes; `--kind` is validated);
   - `gap` — log Chinese senses the lexicon really lacks into `_temp/缺词候选.md`, as a to-do list for the lexicon's editors.
 
@@ -151,7 +151,7 @@ install.ps1 · install.sh       local installers
 
 ### Honest limits
 
-- `check` verifies **forms and syllable structure only**. It cannot prove a sentence grammatical; Claude is instructed to check syntax against the handbook, and to list every "extrapolated" construction in the proofreading notes.
+- `check` verifies **forms, syllable structure and compound length only**. It cannot prove a sentence grammatical; Claude is instructed to check syntax against the handbook, and to list every "extrapolated" construction in the proofreading notes.
 - The skill treats the lexicon and handbook as authoritative; the example translations are *layout* models, not lexical authorities (e.g. the old 2nd person `tə́k` is superseded by `nī`).
 - Quality tracks the archive: if the archive is out of date, so is the output.
 
@@ -189,7 +189,7 @@ install.ps1 · install.sh       local installers
 - **翻译手艺**，提炼自《文学与翻译汇编》：两定律、四步法、五禁例、意象照翻、叠字二分、「不写说不出」的纪律、损失清单；
 - **`scripts/nakthu_lex.py`**（纯标准库 Python）：
   - `lookup` 按词形或汉义查词；
-  - `check` 校验词形是否在册、连字符单元是否一格一音节、临时词占比是否 ≤ 5%；
+  - `check` 校验词形是否在册、连字符单元是否一格一音节、复合是否过了长度上限（内容段常规三至多四，整串常规五至多六，载调小词常规二至多三）、临时词占比是否 ≤ 5%；
   - `coin` 把新铸的 **✧ 词**登记到 `_temp/新铸词列表.md`（自动拦截撞形与同形两义，`--kind` 受校验）；
   - `gap` 把词典里真查不到的汉义登记到 `_temp/缺词候选.md`，作为给词典编委的待办清单。
 
@@ -301,7 +301,7 @@ install.ps1 · install.sh       本地安装脚本
 
 ### 诚实的边界
 
-- `check` 只核**词形与一格一音节**，不能证明句子合乎语法。skill 要求 Claude 对照词法手册自查语法，并把「译者往前推」的句式逐条写进校记。
+- `check` 只核**词形、一格一音节与复合的长度**，不能证明句子合乎语法。skill 要求 Claude 对照词法手册自查语法，并把「译者往前推」的句式逐条写进校记。
 - 词典与词法手册是权威；范文只是**体例**范本，不是词形权威（例如旧第二人称 `tə́k` 已由 `nī` 取代）。
 - 产出质量随档案：档案旧，译文就旧。
 

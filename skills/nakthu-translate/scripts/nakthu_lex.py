@@ -287,6 +287,43 @@ def is_clitic(lex: Lex, part: str) -> bool:
     return k in CLITIC_ZERO or base(k) in CLITIC_BASES or ("-" + k) in lex.entries
 
 
+# 复合的三条上限（词法手册四 · 6、二 · 7）：常规线之内随便用，过了常规线要有名目，硬上限之外一律拆
+CONTENT_NORM, CONTENT_MAX = 3, 4    # 内容段：载调的词根
+TOTAL_NORM, TOTAL_MAX = 5, 6        # 整串：连限定前位、语域前缀、载调小词、零调后附一起数
+PARTICLE_NORM, PARTICLE_MAX = 2, 3  # 载调小词（循格的载调形算在内）
+PARTICLE_TRIPLE = ["vlə", "zə", "ʃə"]  # 三连只有互—能—虚一种次序
+DENSITY_LINE = 30                   # 复合词符占全篇词符的参考线（%），只作自查
+DETERMINERS = {unicodedata.normalize("NFD", x) for x in ("nā", "nī", "sə̀k", "mām", "dīk", "dūk", "wā")}
+
+
+def has_tone(part: str) -> bool:
+    return any(ch in TONE_MARKS for ch in nfd(part))
+
+
+def count_segments(lex: Lex, parts):
+    """一个连字符串里各段分类。返回 (内容段数, 总段数, 载调小词的骨架列表)。
+
+    限定前位（人称词、指示词、wā，连写在最前）、语域前缀、载调小词、零调后附都不计入内容段，只进总段。
+    """
+    n, content, toned, lead = len(parts), 0, [], True
+    for i, p in enumerate(parts):
+        k = key(p)
+        if lead and i < n - 1 and k in DETERMINERS:
+            continue
+        lead = False
+        if i < n - 1 and not has_tone(p) and (k + "-") in lex.entries:
+            continue  # 语域前缀
+        if i > 0:
+            b = base(k)
+            if b in CLITIC_BASES and has_tone(p):
+                toned.append(b)
+                continue
+            if k in CLITIC_ZERO or b in CLITIC_BASES or ("-" + k) in lex.entries:
+                continue
+        content += 1
+    return content, n, toned
+
+
 def classify_part(lex: Lex, part: str, idx: int, attached: bool):
     """返回 (状态, 说明)。状态: ok / coined / variant / unknown"""
     k = key(part)
@@ -312,7 +349,8 @@ def cmd_check(args):
     lex = Lex(root, resolve_coin_path(args.temp))
     text = sys.stdin.read() if args.file == "-" else Path(args.file).read_text(encoding="utf-8")
     problems, new_compounds, variants, coined_used = [], [], [], {}
-    content_tokens = 0
+    long_forms = []
+    content_tokens = compound_tokens = 0
     for ln, line in enumerate(text.splitlines(), 1):
         # 去掉 〔〕 注记与汉字
         clean = nfd(re.sub(r"〔[^〕]*〕", " ", line))
@@ -339,16 +377,46 @@ def cmd_check(args):
                 if vg != 1 and not re.fullmatch(r"[ʔ…]*", p):
                     problems.append((ln, tok, f"段 `{p}` 含 {vg} 个韵核：疑似多音节未加连字符"))
             whole = key(core)
-            if whole in lex.entries:
-                continue
-            if whole in lex.coined:
-                coined_used[whole] = ln
-                continue
             # 剥掉词尾的附着成分（循格、判据、复数、过程小词…）：它们是能产的，不算新词
             stem = list(parts)
             while len(stem) > 1 and is_clitic(lex, stem[-1]):
                 stem.pop()
             skey = key("-".join(stem))
+            # 复合的三条上限
+            if not any(re.fullmatch(r"[A-Z]{1,3}", p) for p in parts):
+                n_content, n_total, toned = count_segments(lex, parts)
+                if n_content >= 2:
+                    compound_tokens += 1
+                registered = whole in lex.entries or whole in lex.coined or (
+                    len(stem) > 1 and (skey in lex.entries or skey in lex.coined))
+                over, near, bad_particles = [], [], []
+                if n_content > CONTENT_MAX:
+                    over.append(f"内容 {n_content} 段，过了上限 {CONTENT_MAX}：拆成短语或句子（前位改循格短语；先立一句再用 dīk-、dūk- 指回；题名写成短语）")
+                elif n_content > CONTENT_NORM:
+                    near.append(f"内容 {n_content} 段：只许两个在册的词相接，或题名、专名、术语、亲属链")
+                if n_total > TOTAL_MAX:
+                    over.append(f"整串 {n_total} 段，过了上限 {TOTAL_MAX}")
+                elif n_total > TOTAL_NORM:
+                    near.append(f"整串 {n_total} 段：只有内容四段的串才到六")
+                if len(toned) > PARTICLE_MAX:
+                    bad_particles.append(f"载调小词 {len(toned)} 枚，过了上限 {PARTICLE_MAX}")
+                elif len(toned) > PARTICLE_NORM:
+                    if toned == PARTICLE_TRIPLE:
+                        near.append("载调小词三连（互—能—虚）：语法的极限，在校记里注一句")
+                    else:
+                        bad_particles.append("载调小词三连只有互—能—虚一种次序（-vlə-zə-ʃə）")
+                if over and registered:
+                    near.append("；".join(over) + "（已登记的旧形，不作先例）")
+                    over = []
+                if over or bad_particles:
+                    problems.append((ln, tok, "；".join(over + bad_particles)))
+                if near:
+                    long_forms.append((ln, tok, "；".join(near)))
+            if whole in lex.entries:
+                continue
+            if whole in lex.coined:
+                coined_used[whole] = ln
+                continue
             if len(stem) < len(parts) and (skey in lex.entries or skey in lex.coined):
                 if skey in lex.coined:
                     coined_used[skey] = ln
@@ -391,6 +459,11 @@ def cmd_check(args):
             seen.add(r[1]); uniq.append(r)
     block("◇ 复合词，各素在册、整体未登记（待判：命名新概念/专名 → coin 登记；当场的透明限定复合 → 不必另立账）", uniq, lambda r: f"L{r[0]}  {r[1]}")
     block("△ 变调/变形：骨架在册，需人工核该调形是否真实可用", variants, lambda r: f"L{r[0]}  {r[1]}  —  {r[2]}")
+    seen_l, uniq_l = set(), []
+    for r in long_forms:
+        if r[1] not in seen_l:
+            seen_l.add(r[1]); uniq_l.append(r)
+    block(f"◆ 过了常规线的长串（内容段 {CONTENT_NORM}、整串 {TOTAL_NORM}、载调小词 {PARTICLE_NORM}），要有名目", uniq_l, lambda r: f"L{r[0]}  {r[1]}  —  {r[2]}")
     print(f"✧ 已登记临时词在本稿中出现：{len(coined_used)} 枚" + ("：" + "、".join(coined_used) if coined_used else ""))
     if content_tokens:
         n_c, n_p = len(coined_used), len(uniq)
@@ -403,7 +476,10 @@ def cmd_check(args):
             flag = f"  ← 超过 {SHORT_CAP} 枚，须重配弯" if n_c > SHORT_CAP else ""
             print(f"临时词：已登记 {n_c} 枚，待判复合 {n_p} 个（全文仅 {content_tokens} 词符，属短文，"
                   f"不看百分比；线是每篇已登记 ✧ ≤ {SHORT_CAP} 枚，且逐枚过铸词四关）{flag}")
-    print("\n注：本脚本只核词形与一格一音节；座架位置、否定位置、判据辖域、事化等语法须人工对照词法手册。")
+        density = 100 * compound_tokens / content_tokens
+        flag = f"  ← 过了 {DENSITY_LINE}% 的参考线：回头看哪些可以换成单词根，哪些可以摊开说" if density > DENSITY_LINE and content_tokens >= SHORT_TEXT else ""
+        print(f"复合词符（内容两段以上）占词符：{density:.1f}%（参考线 {DENSITY_LINE}%，只作自查；诗题、术语密的文章天然偏高）{flag}")
+    print("\n注：本脚本只核词形、一格一音节与复合的长度；座架位置、否定位置、判据辖域、事化等语法须人工对照词法手册。")
 
 
 # ---------------------------------------------------------------- coin
@@ -415,6 +491,9 @@ COIN_HEAD = """# 新铸词列表
 2. **级由形算出**：四个槽逐一读，取最晚那一项资源的级。
 3. **「例句不够」与「语言缺词」是两件事**：真缺的标 ✦ 候选，另交词典编委，不在此账停留。
 4. 过铸词四关：格点核查（骨架空）· 不添新簇 · 年代落位 · 听感回避。
+5. **行首标 ✦ 的已收入《分级词典》《词典》**，不再是临时词：`check` 按词典词算，`coin` 不许重铸。行留在这里，作首见记录。
+6. **复合守三条上限**：内容段常规三、至多四（四段只许两个在册的词相接，或题名、专名、术语、亲属链），五段不许；整串连限定前位、语域前缀、小词、后附常规五、至多六；载调小词常规两枚、至多三枚。超限的拆成短语或句子。
+7. **当场的透明复合，第二篇再用即登记**：头一次用、中心语在册的可以不立账，在译解里拆开说一遍；别的篇目再用到，就登进本列表，形与义从此固定。`nā-X`、`dīk-X` 之类的所属与指示连写不是构词，不登记。
 
 | ✧形 | 构成（逐槽或构拟） | 义 | 类 | 级 | 首见（篇目·日期） |
 |---|---|---|---|---|---|
