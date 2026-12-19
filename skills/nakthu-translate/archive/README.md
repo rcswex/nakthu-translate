@@ -3,21 +3,63 @@
 本目录是 `nakthu-translate` 自带的**梦天语档案快照**，让 skill 自足，不依赖外部文件。
 This directory is the **self-contained snapshot of the Nakthu archive** bundled with the skill.
 
-- 快照日期 / Snapshot: 2026-12-05
-- 来源 / Source: 创制者的活档案 `language/`（词典 1062 条：两部词典正文各 1062 条，回补已清零）
+- 快照日期 / Snapshot: 2026-12-19
+- 来源 / Source: 创制者的活档案 `language/`（《词典》8,631 条，《分级词典》从中选 1,628 条，《汉字—梦天语词典》6,763 个字头）
 - 项目主页 / Project site: <https://rcswex.github.io/nakthu/>
 
 | 文件 | 内容 |
 |---|---|
 | `language/_grammar_book/grammar-handbook.md`（梦天语词法手册） | 词法手册：成熟梦天语的最新语法（权威） |
-| `language/graded-dictionary.md`（梦天语分级词典） | 分级词典（十级） |
 | `language/dictionary.md`（梦天语词典） | 词典 |
-| `language/provisional-ledger.md`（临时词账） | ✧ 临时词账与 37 枚回补名单 |
-| `language/main-book.md`（梦天语（Nakthu）：一门旨在加速人类进步的造语） | 主书 v1.5 |
+| `language/graded-dictionary.md`（梦天语分级词典） | 分级词典（十级） |
+| `language/han-dictionary.md`（汉字—梦天语词典） | 按汉字查译词 |
+| `language/main-book.md`（梦天语（Nakthu）：一门旨在加速人类进步的造语） | 主书 |
 | `language/compendium.md`（梦天语（Nakthu）文学与翻译汇编【上册】） | 文学与翻译汇编 |
-| `language/overview.md`（语言概况）· `register-samples.md`（文体示例集）· `greetings.md`（寒暄与应对语定稿） | 概况、文体样例、寒暄 |
-| `language/ten-lessons.md`（十课通稿）· `intro-lesson.md`（绪论课） | 教材 |
-| `language/_zhihu/`：`yudao_nakthu.md`（遇到_梦天语译）· `zhishengxianshi-ge_nakthu.md`（至圣先师歌_梦天语译）· `aphorisms.md`（哲理句辑）· `fuyan-style.md`（文体介绍之浮艳风） | 范文：《遇到》《至圣先师歌》，及哲理句辑、浮艳风文体介绍 |
+| `language/stylistics-handbook.md`（梦天语文体学手册）· `register-samples.md`（文体示例集） | 文体的读法与例文 |
+| `language/overview.md`（语言概况）· `greetings.md`（寒暄与应对语定稿）· `verb-endings.md`（动词的收尾） | 概况、寒暄、动根与收尾 |
+| `language/ten-lessons.md`（十课通稿）· `intro-lesson.md`（绪论课）· `provisional-ledger.md`（临时词账） | 教材；词账是第九课供试读的二十六个音节 |
+| `language/key-to-words.md`（《字钥》梦天语语法口诀）· `jokes.md`（梦天语笑话集） | 口诀与注疏；笑话二十则 |
+| `language/literature/` | 文库三十三篇，见下表 |
+
+### 文库 / Library
+
+文件名与项目网站 `read/` 下各页相同。 File names match the pages under `read/` on the project site.
+
+| 文件 | 篇名 |
+|---|---|
+| `a_life_on_the_phone.md` | 沉迷手机的人 |
+| `a_story_in_the_rain.md` | 雨中的故事 |
+| `battle_song_of_a_strong_army.md` | 强军战歌 |
+| `big_fish.md` | 大鱼 |
+| `brightest_star_in_the_night_sky.md` | 夜空中最亮的星 |
+| `candied_hawthorn.md` | 冰糖葫芦 |
+| `canned_mackerel.md` | サバ缶 |
+| `contemplation.md` | 智慧经典《观照》（« gā »） |
+| `dare_to_love_dare_to_act.md` | 敢爱敢做 |
+| `encounter.md` | 遇到 |
+| `english_causative_verbs.md` | 英语中的使役动词 |
+| `fireflies.md` | 萤火虫 |
+| `heart_sutra.md` | 般若波罗蜜多心经 |
+| `heart_sutra_in_plain_language.md` | 般若波罗蜜多心经（白话文改编） |
+| `hymn_to_confucius.md` | 至圣先师歌 |
+| `lost_youth.md` | 废青 |
+| `march_of_the_volunteers.md` | 义勇军进行曲 |
+| `my_lifelong_companion.md` | 家后 |
+| `myself_and_i.md` | 我与自身（语料） |
+| `philosophical_fragments.md` | 梦天语哲理句辑 |
+| `song_of_the_fish.md` | 鱼歌 |
+| `song_of_the_great_northern_wilderness.md` | 北大荒人的歌 |
+| `suddenly_in_heaven_and_earth.md` | 顿入乾坤 |
+| `surround_us_lord.md` | Surround Us Lord |
+| `the_bridge_and_four_ways_of_knowing.md` | 桥与四种知 |
+| `the_limits_of_nominalization.md` | 事化能走多远（语法探索） |
+| `the_old_place.md` | 老地方 |
+| `the_ornate_style.md` | 文体介绍之“浮艳风” |
+| `the_quiet_maiden.md` | 静女 |
+| `the_way.md` | 道（哲学经典选段，原创） |
+| `three_levels_of_philosophical_expression.md` | 梦天语哲学三层句 |
+| `why_the_rush.md` | 慌啥子嘛 |
+| `wilderness_first_aid.md` | 野外急救与突发状况行动 |
 
 ## 说明 / Notes
 

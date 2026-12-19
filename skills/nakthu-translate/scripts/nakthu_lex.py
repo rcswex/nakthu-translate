@@ -5,7 +5,7 @@ nakthu_lex.py - 梦天语译写辅助（仅标准库）
 
 子命令
   where                         显示解析到的档案路径
-  lookup <词形或汉字> [...]      查词：按转写词形（忽略调符也行）或按汉义；--all 连释义正文里的提及也列出
+  lookup <词形或汉字> [...]      查词：按转写词形（忽略调符也行）或按汉义；汉字另查《汉字—梦天语词典》；--all 连释义正文里的提及也列出
   check  <文件|->               校验一段梦天语转写：词形是否在册、一格一音节、冒号误用、复合长度、小词叠放、临时词占比
   coin   --form ... --gloss ... 把新铸 ✧ 词登记到 _temp/新铸词列表.md（先查撞形；--kind 限五类）
   gap    --zh ... --handled ... 把词典里查不到的汉义登记到 _temp/缺词候选.md（给词典编委）
@@ -48,6 +48,9 @@ MAIN_BOOK = ("main-book.md", "梦天语（Nakthu）：一门旨在加速人类�
 COMPENDIUM = ("compendium.md", "梦天语（Nakthu）文学与翻译汇编【上册】.md")
 REGISTER_SAMPLES = ("register-samples.md", "梦天语文体示例集.md")
 HANDBOOK = ("grammar-handbook.md", "梦天语词法手册.md")
+HAN = ("han-dictionary.md", "汉字—梦天语词典.md")
+STYLISTICS = ("stylistics-handbook.md", "梦天语文体学手册.md")
+VERB_ENDINGS = ("verb-endings.md", "动词的收尾.md")
 
 
 def find_file(base_dir: Path, names) -> Path:
@@ -207,6 +210,25 @@ class Lex:
                     if key(f) not in self.entries:
                         self._add(f, lv, "词账·回补", "（回补之一；若词典正文未收，释义见主书/词账）")
 
+    def han_rows(self):
+        """《汉字—梦天语词典》的正条：(字头, 拼音, 例词, 译词, 释义)。按需载入，只供 lookup 用；
+        卷中所增的词头都已收进《梦天语词典》，check 不必读它。"""
+        path = find_file(self.lang, HAN)
+        rows, head = [], ""
+        if not path.exists():
+            return rows
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.startswith("|"):
+                continue
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) != 5 or not re.fullmatch(r"`[^`]+`", cells[3]):
+                continue
+            m = re.search(r"\*\*([^*]+)\*\*", cells[0])
+            if m:
+                head = m.group(1)
+            rows.append((head, cells[1], cells[2], cells[3].strip("`"), cells[4]))
+        return rows
+
     def _load_coin_list(self, path: Path):
         if not path.exists():
             return
@@ -235,6 +257,7 @@ class Lex:
 # ---------------------------------------------------------------- lookup
 def cmd_lookup(args):
     lex = Lex(resolve_root(args.root), resolve_coin_path(args.temp))
+    han_cache = None
     for q in args.query:
         print(f"== {q}")
         hits = []
@@ -284,7 +307,20 @@ def cmd_lookup(args):
                 break
         if body and not args.all:
             print(f"  （另有 {body} 条仅在释义正文里提到「{q}」，未列出；加 --all 查看。）")
-        if not hits:
+        han = []
+        if CJK.search(q):
+            if han_cache is None:
+                han_cache = lex.han_rows()
+            # 字头恰好是它的在前，例词恰好是它的次之，例词里含它的再次
+            han = sorted(((0 if q == h else 1 if q == w else 2), i, (h, py, w, f, g))
+                         for i, (h, py, w, f, g) in enumerate(han_cache) if q == h or q in w)
+            if han:
+                print(f"  —— 《汉字—梦天语词典》（字头、读音、例词、译词、释义；先读例词选义）")
+                for _, _, (h, py, w, f, g) in han[:args.limit]:
+                    print(f"  [汉字卷] {h} {py}  {w}  {f}  {g[:args.width]}")
+                if len(han) > args.limit:
+                    print(f"  …（已截断，共 {len(han)} 行；加 --limit 看更多）")
+        if not hits and not han:
             print("  （【】栏与释义开头都没有它。这不等于语言缺这个词：\n"
                   "   先试同义字、上位词、本名与限定复合，再加 --all 翻释义正文；\n"
                   "   确认真缺，用 `gap` 登记缺词候选，用 `coin` 登记你选的 ✧ 处理。）")
@@ -368,6 +404,18 @@ def is_ccv_verb(lex: Lex, form: str) -> bool:
     if not m:
         return False
     return not m.group(2) or bool(lex.by_base.get(b[:-1]))
+
+
+def is_rhetorical_long(lex: Lex, parts, attached: bool) -> bool:
+    """修辞长读（词法手册四 · 1）：独立成词、没有连字符、单元音的在册实词，韵核 `i` `ə` `u` 延长，原调不变。
+    `i:` 点重，`ə:` 强调，`u:` 隔时隔地仍接原指。去掉冒号之后的短形须在册。"""
+    if attached or len(parts) != 1:
+        return False
+    k = key(parts[0])
+    if not re.search(r"[iəu][\u0300-\u036f]*:", k):
+        return False
+    short = k.replace(":", "")
+    return short in lex.entries and sum(ch in VOWELS for ch in base(short)) == 1
 
 
 def classify_part(lex: Lex, part: str, idx: int, attached: bool):
@@ -467,6 +515,8 @@ def cmd_check(args):
                 if lex.coined_only(skey):
                     coined_used[skey] = ln
                 continue
+            if is_rhetorical_long(lex, parts, attached):
+                continue
             statuses = [classify_part(lex, p, i, attached) for i, p in enumerate(stem)]
             kinds = [s for s, _ in statuses]
             if len(stem) == 1:
@@ -478,7 +528,7 @@ def cmd_check(args):
                 elif s == "variant":
                     variants.append((ln, tok, note))
                 else:
-                    problems.append((ln, tok, "未登记：词典/词账/新铸词列表都没有"))
+                    problems.append((ln, tok, "未登记：词典/新铸词列表都没有"))
             else:
                 if "unknown" in kinds:
                     bad = [p for p, (s, _) in zip(stem, statuses) if s == "unknown"]
@@ -536,9 +586,9 @@ def cmd_check(args):
 # ---------------------------------------------------------------- coin
 COIN_HEAD = """# 新铸词列表
 
-**译写过程中产生的 ✧ 临时词。** 不是词典：进不了词典、词表、考级。规矩同《临时词账》：
+**译写过程中产生的 ✧ 临时词。** 不是词典：进不了词典、词表、考级。规矩：
 
-1. **铸之前先查**（`nakthu_lex.py lookup`）：词典、分级词典、词账、本列表。撞形即并，不许同一个形两个义。
+1. **铸之前先查**（`nakthu_lex.py lookup`）：词典、分级词典、本列表。撞形即并，不许同一个形两个义。
 2. **级由形算出**：四个槽逐一读，取最晚那一项资源的级。
 3. **「例句不够」与「语言缺词」是两件事**：真缺的标 ✦ 候选，另交词典编委，不在此账停留。
 4. 过铸词四关：格点核查（骨架空）· 不添新簇 · 年代落位 · 听感回避。
@@ -600,9 +650,9 @@ def cmd_where(args):
     root = resolve_root(args.root)
     lang = root / "language"
     print(f"档案根：{root}")
-    for base_dir, names in ((lang, GRADED), (lang, DICT), (lang, LEDGER), (lang, MAIN_BOOK),
-                            (lang, COMPENDIUM), (lang, REGISTER_SAMPLES),
-                            (lang / "_grammar_book", HANDBOOK)):
+    for base_dir, names in ((lang, GRADED), (lang, DICT), (lang, HAN), (lang, LEDGER), (lang, MAIN_BOOK),
+                            (lang, COMPENDIUM), (lang, STYLISTICS), (lang, REGISTER_SAMPLES),
+                            (lang, VERB_ENDINGS), (lang / "_grammar_book", HANDBOOK)):
         p = find_file(base_dir, names)
         print(f"  {'✓' if p.exists() else '✗'} {p}")
     cp = resolve_coin_path(args.temp)

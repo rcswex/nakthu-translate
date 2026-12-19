@@ -36,8 +36,8 @@ Also included:
 
 - **Translation craft** distilled from the project's *Literature & Translation Compendium*: two laws of translation, the four-step method, the five prohibitions, "keep the image", reduplication rules, the "never say *unsayable*" discipline, a loss ledger.
 - **`scripts/nakthu_lex.py`** (stdlib-only Python):
-  - `lookup` — find a form or a Chinese gloss in the lexicons;
-  - `check` — verify that every form is attested, one syllable per hyphen-unit, that compounds stay within the length limits (content segments 3, at most 4; whole string 5, at most 6; toned particles 2, at most 3), and that provisional words stay under 5 %;
+  - `lookup` — find a form or a Chinese gloss in the lexicons, and the rows of the Chinese-character dictionary that match;
+  - `check` — verify that every form is attested, one syllable per hyphen-unit, that compounds stay within the length limits (content segments 3, at most 4; whole string 5, at most 6; toned particles 2, at most 3), that toned particles stack in the right order, and that provisional words stay under 20 % (CCV action verbs are not counted);
   - `coin` — register newly coined **✧ words** into `_temp/新铸词列表.md` (rejects collisions and same-form/different-sense clashes; `--kind` is validated);
   - `gap` — log Chinese senses the lexicon really lacks into `_temp/缺词候选.md`, as a to-do list for the lexicon's editors.
 
@@ -49,19 +49,22 @@ That is all. **The skill is self-contained: the Nakthu archive it translates fro
 
 ### What is bundled
 
-`skills/nakthu-translate/archive/language/` is a snapshot (2026-11-22, ≈ 2.7 MB) of the project's core knowledge, so Claude can look every word and rule up instead of guessing:
+`skills/nakthu-translate/archive/language/` is a snapshot (2026-12-19, ≈ 6.5 MB, 49 files) of the project's core knowledge, so Claude can look every word and rule up instead of guessing:
 
 | File | Role |
 |---|---|
 | `_grammar_book/grammar-handbook.md` (词法手册) | **Grammar handbook** — mature Nakthu, by word class, with examples and counter-examples (authoritative) |
-| `graded-dictionary.md` (分级词典) · `dictionary.md` (词典) · `provisional-ledger.md` (临时词账) | Graded lexicon (10 levels), lexicon, provisional-word ledger |
+| `dictionary.md` (词典) · `graded-dictionary.md` (分级词典) | Lexicon (8,631 entries) and the graded lexicon drawn from it (1,628 entries in 10 levels) |
+| `han-dictionary.md` (汉字—梦天语词典) | Chinese-character-to-Nakthu dictionary: 6,763 characters, each row giving reading, example word, Nakthu rendering and sense |
 | `main-book.md` (主书) | Main book (design rationale) |
 | `compendium.md` (文学与翻译汇编) | *Literature & Translation Compendium* (registers, translation craft) |
-| `overview.md` · `register-samples.md` · `greetings.md` | Overview, register samples, greetings |
-| `ten-lessons.md` (十课通稿) · `intro-lesson.md` (绪论课) | Ten-lesson course and introduction |
-| `_zhihu/` | Model translations (*遇到*, *至圣先师歌*) used as `-doc` layout models |
+| `stylistics-handbook.md` (文体学手册) · `register-samples.md` (文体示例集) | Stylistics handbook with 22 sets of sample texts; register samples |
+| `overview.md` · `greetings.md` · `verb-endings.md` (动词的收尾) | Overview, greetings and replies, verb roots and their endings |
+| `ten-lessons.md` (十课通稿) · `intro-lesson.md` (绪论课) · `provisional-ledger.md` (临时词账) | Ten-lesson course, introduction, and the course's trial-syllable ledger |
+| `key-to-words.md` (《字钥》) · `jokes.md` (笑话集) | *Key to Words*, a grammar in 142 mnemonic verses; twenty jokes |
+| `literature/` | The library: 33 translations and original texts (e.g. `encounter.md` 遇到, `hymn_to_confucius.md` 至圣先师歌), used as examples and `-doc` layout models |
 
-File names are ASCII on purpose (Claude Chat rejects zip paths containing non-ASCII characters); the Chinese book titles are in parentheses. Authority order when sources disagree: handbook > lexicons > main book > compendium > model translations. The snapshot can be overridden: set `NAKTHU_ROOT` (or pass `-root=`) to use a live copy of the archive instead; `tools/sync_archive.ps1` refreshes the snapshot from a live archive.
+File names are ASCII on purpose (Claude Chat rejects zip paths containing non-ASCII characters); the Chinese book titles are in parentheses. Authority order when sources disagree: handbook > lexicons > main book > compendium > library texts. The snapshot can be overridden: set `NAKTHU_ROOT` (or pass `-root=`) to use a live copy of the archive instead; `tools/sync_archive.ps1` refreshes the snapshot from a live archive.
 
 ### Installation
 
@@ -94,7 +97,7 @@ Chat does **not** read `~/.claude/skills`; skills are uploaded as a zip in Setti
 ```bash
 git clone https://github.com/rcswex/nakthu-translate.git
 cd nakthu-translate
-python tools/build_zip.py            # → dist/nakthu-translate.zip (about 1 MB)
+python tools/build_zip.py            # → dist/nakthu-translate.zip (about 2.5 MB)
 ```
 
 1. In Chat open **Settings → Capabilities** and make sure **code execution and file creation** is on (the lookup/check scripts and the bundled archive are read from the sandbox).
@@ -142,7 +145,7 @@ skills/nakthu-translate/
     grammar-card.md            quick grammar card (the handbook is authoritative)
     output-formats.md          templates for the three modes + coinage list
   scripts/nakthu_lex.py        lookup / check / coin / gap
-  data/backfill-glosses.md         glosses for the 37 back-filled words the lexicon body lacks
+  data/backfill-glosses.md     supplementary glosses for registered words the lexicon body lacks (currently empty)
   archive/                     bundled Nakthu archive snapshot (handbook, lexicons, main book, compendium …)
 tools/sync_archive.ps1         maintainer: refresh the snapshot from a live archive
 tools/build_zip.py             build dist/nakthu-translate.zip for Claude Chat upload
@@ -188,7 +191,7 @@ install.ps1 · install.sh       local installers
 
 - **翻译手艺**，提炼自《文学与翻译汇编》：两定律、四步法、五禁例、意象照翻、叠字二分、「不写说不出」的纪律、损失清单；
 - **`scripts/nakthu_lex.py`**（纯标准库 Python）：
-  - `lookup` 按词形或汉义查词；
+  - `lookup` 按词形或汉义查词，汉字另列《汉字—梦天语词典》里命中的行；
   - `check` 校验词形是否在册、连字符单元是否一格一音节、复合是否过了长度上限（内容段常规三至多四，整串常规五至多六，载调小词常规二至多三）、小词的叠放次序对不对、临时词占比是否 ≤ 20%（实义的 CCV 动词不计入）；
   - `coin` 把新铸的 **✧ 词**登记到 `_temp/新铸词列表.md`（自动拦截撞形与同形两义，`--kind` 受校验）；
   - `gap` 把词典里真查不到的汉义登记到 `_temp/缺词候选.md`，作为给词典编委的待办清单。
@@ -201,19 +204,22 @@ install.ps1 · install.sh       local installers
 
 ### 内置了什么
 
-`skills/nakthu-translate/archive/language/` 是项目核心知识的快照（2026-11-22，约 2.7 MB），Claude 译写时逐词逐规则查档案，而不是凭印象：
+`skills/nakthu-translate/archive/language/` 是项目核心知识的快照（2026-12-19，约 6.5 MB，49 个文件），Claude 译写时逐词逐规则查档案，而不是凭印象：
 
 | 文件 | 作用 |
 |---|---|
 | `_grammar_book/grammar-handbook.md`（词法手册） | **词法手册**：成熟梦天语，按词类查，有例有误例（权威） |
-| `graded-dictionary.md`（分级词典）· `dictionary.md`（词典）· `provisional-ledger.md`（临时词账） | 分级词典（十级）、词典、✧ 临时词账 |
+| `dictionary.md`（词典）· `graded-dictionary.md`（分级词典） | 词典（8,631 条）与从中选出的分级词典（1,628 条，十级） |
+| `han-dictionary.md`（汉字—梦天语词典） | 按汉字查译词：6,763 个字头，每行是读音、例词、译词、释义 |
 | `main-book.md`（主书） | 主书（设计理由） |
 | `compendium.md`（文学与翻译汇编） | 《文学与翻译汇编》（文体志、翻译手艺） |
-| `overview.md` · `register-samples.md` · `greetings.md` | 概况、文体样例、寒暄 |
-| `ten-lessons.md`（十课通稿）· `intro-lesson.md`（绪论课） | 十课教材与绪论 |
-| `_zhihu/` | 范文《遇到》《至圣先师歌》等，`-doc` 的体例范本 |
+| `stylistics-handbook.md`（文体学手册）· `register-samples.md`（文体示例集） | 文体学手册（二十二组例文）、文体样例 |
+| `overview.md` · `greetings.md` · `verb-endings.md`（动词的收尾） | 概况、寒暄与应对、动根与收尾 |
+| `ten-lessons.md`（十课通稿）· `intro-lesson.md`（绪论课）· `provisional-ledger.md`（临时词账） | 十课教材、绪论、十课的试读音节小账 |
+| `key-to-words.md`（《字钥》）· `jokes.md`（笑话集） | 语法口诀 142 颂与注疏；笑话二十则 |
+| `literature/` | 文库三十三篇（如 `encounter.md` 遇到、`hymn_to_confucius.md` 至圣先师歌），范文与用例，`-doc` 的体例范本 |
 
-文件名特意用 ASCII（Claude Chat 上传会拒绝含中文的 zip 路径），括号里是中文书名。各来源冲突时的权威次序：词法手册 > 词典 > 主书 > 汇编 > 范文。快照可以被覆盖：设环境变量 `NAKTHU_ROOT`（或 `-root=`）即改用活档案；`tools/sync_archive.ps1` 可从活档案刷新快照。
+文件名特意用 ASCII（Claude Chat 上传会拒绝含中文的 zip 路径），括号里是中文书名。各来源冲突时的权威次序：词法手册 > 词典 > 主书 > 汇编 > 文库。快照可以被覆盖：设环境变量 `NAKTHU_ROOT`（或 `-root=`）即改用活档案；`tools/sync_archive.ps1` 可从活档案刷新快照。
 
 ### 安装
 
@@ -246,7 +252,7 @@ Chat **不会**读 `~/.claude/skills`，skill 要在设置里以 zip 上传。�
 ```bash
 git clone https://github.com/rcswex/nakthu-translate.git
 cd nakthu-translate
-python tools/build_zip.py            # → dist/nakthu-translate.zip（约 1 MB）
+python tools/build_zip.py            # → dist/nakthu-translate.zip（约 2.5 MB）
 ```
 
 1. 在 Chat 打开 **设置 → 功能（Capabilities）**，确认已开启**代码执行与文件创建**（查词、校验脚本和内置档案都要在沙盒里读取）。
@@ -292,7 +298,7 @@ skills/nakthu-translate/
     grammar-card.md            语法速查卡（以词法手册为准）
     output-formats.md          三种模式与新铸词列表的模板
   scripts/nakthu_lex.py        查词 / 校验 / 登记新铸词 / 登记缺词
-  data/backfill-glosses.md         31 枚回补词（词典正文未收）的释义索引
+  data/backfill-glosses.md     在册而词典正文未收的词的释义补遗（现为空表）
   archive/                     内置梦天语档案快照（词法手册、词典、主书、汇编……）
 tools/sync_archive.ps1         维护者用：从活档案刷新快照
 tools/build_zip.py             打出 dist/nakthu-translate.zip，供 Claude Chat 上传
