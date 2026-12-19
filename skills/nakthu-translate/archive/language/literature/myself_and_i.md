@@ -11,7 +11,7 @@
 ```
 nā ʔəʔ mām
 
-dīk-ʃə̄m-əe:, nā-də lə̄k-hə̄p-nəm mlə́-lə́. hə̄θ ɣə̄h-u:. ʃə̄h-hə̄ɣ-nəm ʃə̄p e: mə̀. ʃə̄t ŋə̄n-i:. ʃə̄t-eu ɣə̄h. lə̄k-hə̄ɣ-nəm wə̄ŋ. ʔāe! nā mə̄t trə́, lə̄s dēt. lə̄s ɣə̄h-ui. lə̄k-hə̄p-nəm lə̄s lə̄r-nə̣m də̄m. nā lə̄k-hə̄ɣ-nəm mām gá. mām-mə̄θ θə̄f-nem.
+dīk-ʃə̄m-əe:, nā-də lə̄k-hə̄p-nəm nə́p-lə́. hə̄θ ɣə̄h-u:. ʃə̄h-hə̄ɣ-nəm ʃə̄p e: mə̀. ʃə̄t ŋə̄n-i:. ʃə̄t-eu ɣə̄h. lə̄k-hə̄ɣ-nəm wə̄ŋ. ʔāe! nā mə̄t trə́, lə̄s dēt. lə̄s ɣə̄h-ui. lə̄k-hə̄p-nəm lə̄s lə̄r-nə̣m də̄m. nā lə̄k-hə̄ɣ-nəm mām gá. mām-mə̄θ θə̄f-nem.
 plə̄r plə̄r plə̄r.
 nā plə̄r stí-e: io ʃōm. iə lə̄k-hə̄t-nəm wə̄k e: mə̀. wə̄k-ie, ei lə̄w. ʔā:!
 
@@ -19,16 +19,16 @@ nā « nī mə́s mə̀ iu kə̉? » mām θụʔ.
 ʔōm…
 nə̃k mə́s-zə̀. nā-stā:-nəm θəok. dīk, ràx mə̀. θəok-də. ʔīm.
 
-nā-rār-nə̄k-əe:, nā smí uə: mə̀. wə̄w tīk pə̀m sə̀k lə̄s-θə̄x-ɣə̀s-nə̄k-nam dīk-lə̄k-nəm də̣x. wə̄w tīs pə̀m sə̀k dīk-lə̄k-num də̣x. sə̀k də̣x pə̀m, nā ʔəʔ sə̀k ku-lə̄s blə́. nā ʔəʔ sə̀k gá-vlə́. sə̀k « nā kūx-hūn-nəm də̣x dlí. » nā θụʔ-e:. sə̀k « gả? » nā θụʔ. nā « ʔām. » sə̀k θụʔ. sə̀k hə̄θ-nem də̣x. sə̀k ɣạs lə̄s-θə̄x mə̀ gə̀ɣ-i:. sə̀k də̣x rīŋ, sə̀k vrēp e: nā hlə́ mə̀. nā ɣə́n uə:. nā lə̄ŋ-nəm də̄x, ɣə̣s mə̀. sə̀k lə̄ŋ-nəm də̣x-ei. lə̄k ŋə̄k-tə̉? lə̄ŋ-nəm fə̄t-əu. nā tá sə̀k gāg-súŋ tām stí-əu. nā sə̀k nā smị kə̄ stí mə̀. iə sə̀k nā smí-iu. sə̀k sə̀θ hló-o:. sə̀k nā smí-eə:.
+nā-rār-nə̄k-əe:, nā smí uə: mə̀. wə̄w tīk pə̀m sə̀k lə̄s-θə̄x-klá-nə̄k-nam dīk-lə̄k-nəm də̣x. wə̄w tīs pə̀m sə̀k dīk-lə̄k-num də̣x. sə̀k də̣x pə̀m, nā ʔəʔ sə̀k ku-lə̄s lə́l. nā ʔəʔ sə̀k gá-vlə́. sə̀k « nā kūx-hūn-nəm də̣x dlí. » nā θụʔ-e:. sə̀k « gả? » nā θụʔ. nā « ʔām. » sə̀k θụʔ. sə̀k hə̄θ-nem də̣x. sə̀k ɣạs lə̄s-θə̄x mə̀ gə̀ɣ-i:. sə̀k də̣x rīŋ, sə̀k vrēp e: nā hlə́ mə̀. nā ɣə́n uə:. nā lə̄ŋ-nəm də̄x, ɣə̣s mə̀. sə̀k lə̄ŋ-nəm də̣x-ei. lə̄k ŋə̄k-tə̉? lə̄ŋ-nəm fə̄t-əu. nā tá sə̀k gāg-súŋ tām stí-əu. nā sə̀k nā smị kə̄ stí mə̀. iə sə̀k nā smí-iu. sə̀k sə̀θ hló-o:. sə̀k nā smí-eə:.
 
-nā dūk-ʃə̄ɣ də̣x-ʃə́ ʔuʔ nā sə̀θ dīk-θīh-nəm mə̀ mlə̣. nā də̄x-ʃə̣. sə̀k dīk-lə̄k-nəm də̄x-ʃə̃!
+nā dūk-ʃə̄ɣ də̣x-ʃə́ ʔuʔ nā sə̀θ dīk-θīh-nəm mə̀ nə̣p. nā də̄x-ʃə̣. sə̀k dīk-lə̄k-nəm də̄x-ʃə̃!
 ʔə̀… nā sə̀k-nəm də̄x ui: ʔoʔ dīk-θīh-nəm hló ui:, ei kə̉?
 ʔēm. nā də̄x ui: mə̀. nā sə̀k smì mə̀ ui:. dēw, nā sə̀k smì-ʃə̀. nə̃k, sə̄w-lə̄s ʃə́s mà!
 
-ʃə̄m-eu:, nā dīk-θīh-nəm mlə́ ʔəʔ ʃə̄t gá. ʃə̄m-eu: mə̀, nā sə̀k ʃə̄h-θə̄x-nəm gá. sə̀k hə̄θ-nẻm? sə̀k hə̄θ-nẹm. iə sə̀k, hə̄θ mə̀. hə̄θ vrēp ták-zə́ mə̀. sə̀k ták-zə̀ əi:. dīk, luəɣ mə̀ iu sə̀k gāg-súŋ. dīk, loəɣ.
+ʃə̄m-eu:, nā dīk-θīh-nəm nə́p ʔəʔ ʃə̄t gá. ʃə̄m-eu: mə̀, nā sə̀k ʃə̄h-θə̄x-nəm gá. sə̀k hə̄θ-nẻm? sə̀k hə̄θ-nẹm. iə sə̀k, hə̄θ mə̀. hə̄θ vrēp ták-zə́ mə̀. sə̀k ták-zə̀ əi:. dīk, luəɣ mə̀ iu sə̀k gāg-súŋ. dīk, loəɣ.
 nā ták iu nā sə̀k smị dlí. iə nā ták-lə̀. nā-tāk ŋə̄n, iə tāk e: sə̀k-nəm də̄x mə̀.
 
-dīk-ʃə̄m-hə̄θ dūk-ʃə̄m-nəm ɣə̄h-tə́. tá hə̄θ ɣə̄h ʔiʔ lə̄s ɣə̄h tām, nā gə̀ɣ mə̀ iə:. nā dīk-kə̄x mlə́-θīh-nám. nā nə-frə̄w stí-mu:. nə̄k u: ɣə̣ʃ-iə.
+dīk-ʃə̄m-hə̄θ dūk-ʃə̄m-nəm ɣə̄h-tə́. tá hə̄θ ɣə̄h ʔiʔ lə̄s ɣə̄h tām, nā gə̀ɣ mə̀ iə:. nā dīk-kə̄x nēp-nám. nā nə-frə̄w stí-mu:. nə̄k u: ɣə̣ʃ-iə.
 nā-θā:-nə̄k « tāk lə̄s-θə̄x-na:m. » θụʔ-e:. nā ták-zə́ ei:. nā brí-u:, tāk sə̀k ʔəʔ nā və̄s-zə́ θə̄. əu nā vrēp ták əi sə̀k. nā vrēp ták-lə̄, ɣə̣s tūk. iə nā vrēp e: sə̀k hlə́ mə̀. dīk-vrēp ʔaʔ nā-stā:.
 dūk-ʃə̄ɣ də̣x eo:. dīk, ʃō:m mə̀. ʃə̄m də̄x iu:. gə́θ-ʃə̄ɣ hə̄θ ɣə̄m-əi. sə̀k dīk-lə̄k-nəm də̄x io:. sə̀k nā smí mə̀ əo, nā gə̀ɣ mə̀ iə:. ʔūm.
 
@@ -91,7 +91,7 @@ nə̃k, mə́s! lə̄k, ā:-nəm. gả?
 
 ```
 〔一〕
-dīk-ʃə̄m-əe:, nā-də lə̄k-hə̄p-nəm mlə́-lə́.
+dīk-ʃə̄m-əe:, nā-də lə̄k-hə̄p-nəm nə́p-lə́.
 这—夜〔立〕，我〔只〕 湖—旁〔循〕 坐〔进行〕。
 hə̄θ ɣə̄h-u:.
 风 冷〔亲身〕。
@@ -143,11 +143,11 @@ dīk, ràx mə̀.
 〔三〕
 nā-rār-nə̄k-əe:, nā smí uə: mə̀.
 我—友〔立〕，我 记 不复 不。
-wə̄w tīk pə̀m sə̀k lə̄s-θə̄x-ɣə̀s-nə̄k-nam dīk-lə̄k-nəm də̣x.
-年 五 前 他 水—木—做—人〔当〕 这—湖〔循〕 去〔完成〕。
+wə̄w tīk pə̀m sə̀k lə̄s-θə̄x-klá-nə̄k-nam dīk-lə̄k-nəm də̣x.
+年 五 前 他 水—木—营造—人〔当〕 这—湖〔循〕 去〔完成〕。
 wə̄w tīs pə̀m sə̀k dīk-lə̄k-num də̣x.
 年 三 前 他 这—湖〔自〕 去〔完成〕。
-sə̀k də̣x pə̀m, nā ʔəʔ sə̀k ku-lə̄s blə́.
+sə̀k də̣x pə̀m, nā ʔəʔ sə̀k ku-lə̄s lə́l.
 他 去〔事〕 之前，我 并 他 生物域—水 喝。
 nā ʔəʔ sə̀k gá-vlə́.
 我 并 他 看〔互〕。
@@ -185,7 +185,7 @@ sə̀k nā smí-eə:.
 他 我 记〔搁〕。
 
 〔四〕
-nā dūk-ʃə̄ɣ də̣x-ʃə́ ʔuʔ nā sə̀θ dīk-θīh-nəm mə̀ mlə̣.
+nā dūk-ʃə̄ɣ də̣x-ʃə́ ʔuʔ nā sə̀θ dīk-θīh-nəm mə̀ nə̣p.
 我 那—日 去〔事〕〔虚拟〕 则 我 今 这—空处〔循〕 不 坐〔事〕。
 nā də̄x-ʃə̣.
 我 去〔本可而终未〕。
@@ -207,7 +207,7 @@ nə̃k, sə̄w-lə̄s ʃə́s mà!
 我〔身〕，眼—水 散〔执行〕 禁！
 
 〔五〕
-ʃə̄m-eu:, nā dīk-θīh-nəm mlə́ ʔəʔ ʃə̄t gá.
+ʃə̄m-eu:, nā dīk-θīh-nəm nə́p ʔəʔ ʃə̄t gá.
 夜〔穷〕，我 这—空处〔循〕 坐 并 星 看〔执行〕。
 ʃə̄m-eu: mə̀, nā sə̀k ʃə̄h-θə̄x-nəm gá.
 夜〔穷〕 不，我 他 天—木〔循〕 看〔执行〕。
@@ -237,8 +237,8 @@ dīk-ʃə̄m-hə̄θ dūk-ʃə̄m-nəm ɣə̄h-tə́.
 这—夜—风 那—夜〔循〕 冷〔很〕。
 tá hə̄θ ɣə̄h ʔiʔ lə̄s ɣə̄h tām, nā gə̀ɣ mə̀ iə:.
 开组 风 冷 且 水 冷 收组，我 坏 不 纵。
-nā dīk-kə̄x mlə́-θīh-nám.
-我 这—石 坐—空处〔当·执行〕。
+nā dīk-kə̄x nēp-nám.
+我 这—石 席〔当·执行〕。
 nā nə-frə̄w stí-mu:.
 我 嗅域—纹花 觉〔嗅〕。
 nə̄k u: ɣə̣ʃ-iə.
@@ -423,7 +423,7 @@ gả?
 | 信息结构 | 立 `-əe:`（两段各立一题）、解 `-ie` ＋ 即 `ei`（不是船，是波）、延 `-eu`（连星也）、搁 `-eə:`、取 `-ue`、只 `-də` |
 | 循格 | `-nəm` 的处所、终点、比较（`dūk-ʃə̄m-nəm ɣə̄h-tə́`、`lə̄ŋ-nəm fə̄t`）、`-num` 的来处、自反框 `nā-nəm`；`-nə̣m də̄m` 真成；三个域形：`-nem` 像、`-nẻm` 像不像、`-nẹm` 像极、`-nam` 作为、`-nám` 当作、`-na:m` 说成是 |
 | 小词 | 过程 `-lə́` `-lə̀` `-lə̣` `-lə̄`；相互 `-vlə́`；能力 `-zə́` `-zə̀`；程度 `-tə́` `-tə̉`；虚拟 `-ʃə́` `-ʃə̣` `-ʃə̃` `-ʃə̀` |
-| 调 | 调 2 异常（`smì` 忘、`gə̀ɣ` 坏）、调 3 执行与命令（`gá`、`mə́s!`）、调 4 问（`və̉s?`、`gả?`）、调 6 完成与事化（`də̣x`、`smị`、`mlə̣`） |
+| 调 | 调 2 异常（`smì` 忘、`gə̀ɣ` 坏）、调 3 执行与命令（`gá`、`mə́s!`）、调 4 问（`və̉s?`、`gả?`）、调 6 完成与事化（`də̣x`、`smị`、`nə̣p`） |
 | 句式 | 事化作内容（`dlí`、`stí`）、嵌入的问 `kə̄`、内容后置 `brí-u:, … θə̄`、引号带两个对象、开组收组 `tá … tām`、选择问 `A ʔoʔ B, ei kə̉?`、经历 `…, ɣə̣s mə̀` 与回数 `ɣə̣s tūk`、时间分句 `pə̀m` `rīŋ`、反事实 `-ʃə́ ʔuʔ`、工具 `X trə́,`、嵌入形 `ɣạs`、存在句、停顿的类别判断 |
 | 对话层 | 应答族 `ʔōm…` `ʔīm` `ʔēm` `ʔūm` `ʔə̄m` `ʔām`，立誓 `nā-nəm ʔûm!`；叹词 `ʔāe!` `ʔā:!`，卡壳 `ʔə̀…`；致谢 `ā:-nəm`；临别 `gả?` |
 | 词 | 理感词 `θəok`，最小对 `luəɣ`／`loəɣ`；敬称 `θā:-nə̄k`；语域前缀 `ku-` `nə-`；象似三连 `plə̄r plə̄r plə̄r`；数词 `tīk` `tīs` `tūk`；白发说成「像雪」（不用颜色词） |
@@ -447,4 +447,4 @@ gả?
 | `hló-o:` | 「他在等」是说出口的猜想，自己明认毫无凭据。真要问他等不等，便要在问处另作标记。 |
 | `dīk-lə̄k-nəm`、`dīk-lə̄k-num` | 五年前来到这片湖，三年前从这片湖离开。同一处地方，一进一出只换一个元音。 |
 | `ʔōm…`、`ʔīm.` | 问话的「我」和答话的「身子」分占两边。身子终于承认，心口压着的是虚压。那声确认到这里才来。 |
-| `gə́θ-ʃə̄ɣ`、`ʃə̄h-hə̄ɣ`、`lə̄k-hə̄p`、`mlə́-θīh` | 明天、空中、湖边、座处，均可在《词典》按完整形式查。 |
+| `gə́θ-ʃə̄ɣ`、`ʃə̄h-hə̄ɣ`、`lə̄k-hə̄p`、`nēp` | 明天、空中、湖边、席，均可在《词典》按完整形式查。 |

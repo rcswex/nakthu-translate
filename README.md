@@ -54,7 +54,7 @@ That is all. **The skill is self-contained: the Nakthu archive it translates fro
 | File | Role |
 |---|---|
 | `_grammar_book/grammar-handbook.md` (词法手册) | **Grammar handbook** — mature Nakthu, by word class, with examples and counter-examples (authoritative) |
-| `dictionary.md` (词典) · `graded-dictionary.md` (分级词典) | Lexicon (8,631 entries) and the graded lexicon drawn from it (1,628 entries in 10 levels) |
+| `dictionary.md` (词典) · `graded-dictionary.md` (分级词典) | Lexicon (8,694 entries) and the graded lexicon drawn from it (1,709 entries in 10 levels) |
 | `han-dictionary.md` (汉字—梦天语词典) | Chinese-character-to-Nakthu dictionary: 6,763 characters, each row giving reading, example word, Nakthu rendering and sense |
 | `main-book.md` (主书) | Main book (design rationale) |
 | `compendium.md` (文学与翻译汇编) | *Literature & Translation Compendium* (registers, translation craft) |
@@ -209,7 +209,7 @@ install.ps1 · install.sh       local installers
 | 文件 | 作用 |
 |---|---|
 | `_grammar_book/grammar-handbook.md`（词法手册） | **词法手册**：成熟梦天语，按词类查，有例有误例（权威） |
-| `dictionary.md`（词典）· `graded-dictionary.md`（分级词典） | 词典（8,631 条）与从中选出的分级词典（1,628 条，十级） |
+| `dictionary.md`（词典）· `graded-dictionary.md`（分级词典） | 词典（8,694 条）与从中选出的分级词典（1,709 条，十级） |
 | `han-dictionary.md`（汉字—梦天语词典） | 按汉字查译词：6,763 个字头，每行是读音、例词、译词、释义 |
 | `main-book.md`（主书） | 主书（设计理由） |
 | `compendium.md`（文学与翻译汇编） | 《文学与翻译汇编》（文体志、翻译手艺） |

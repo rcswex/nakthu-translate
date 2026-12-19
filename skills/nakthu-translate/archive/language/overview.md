@@ -42,7 +42,7 @@
 | Morphology: one syllable = one grid point, four slots | 形态：**一格一音节**，一个音节四个槽 |
 | Combination: compound, register prefix, zero-tone clitic | 组合：**复合 · 语域前缀 · 零调附着**，**没有第四种** |
 | Signature: every assertion can be asked for its source; evidentials mark it where it matters | 特点：**断言要交代得出来路** |
-| **1,628 teaching entries** in ten levels | 《分级词典》从普通《词典》选出 **1628 条**，分十级与《十课》合读。文学、历法和汉字查译用词各取有代表性的例子 |
+| **1,709 teaching entries** in ten levels | 《分级词典》从普通《词典》选出 **1709 条**，分十级与《十课》合读。文学、历法和汉字查译用词各取有代表性的例子 |
 
 ### English narration
 
@@ -209,7 +209,7 @@ Below: numbers, the grid, the two axes, the six tones, the three joins, the `/a/
 
 ---
 
-**动词也有高级语域。** `rát` 买，`brá` 购置。两者说同一笔交易。`rə̄t` 币，`rāt` 钱，`rát` 买。`brə́` 吃，纳入自身，`brá` 购置，依交易取得。普通 `CCV` 与 `CaC` 构词层次相近。`CCa` 还多一次抽取，`a:` 在相应短形上再越出一层。`rát` 已是家常话，`brá` 仍听来庄重。`ʃrú-nə̄k` 是现代的寻人，`θmí-nə̄k` 是医生。仍称 `mə̄m-gə̣s-nə̄k` 查体人，在现代多指沿袭传统医学的医者。天媒保留宗教称号。
+**动词也有高级语域。** `rát` 买，`brá` 购置。两者说同一笔交易。`rə̄t` 币，`rāt` 钱，`rát` 买。`brə́` 摄食，纳入自身，`brá` 购置，依交易取得。普通 `CCV` 与 `CaC` 构词层次相近。`CCa` 还多一次抽取，`a:` 在相应短形上再越出一层。`rát` 已是家常话，`brá` 仍听来庄重。`ʃrú-nə̄k` 是现代的寻人，`θmí-nə̄k` 是医生。仍称 `mə̄m-gə̣s-nə̄k` 查体人，在现代多指沿袭传统医学的医者。天媒保留宗教称号。
 
 ## 六 · 三种接法，没有第四种
 
@@ -348,7 +348,7 @@ sə̄ŋ gə̀ɣ-i: ʔəʔ nə̄k də̄x-i:.
 | `iu` 因 | `zliuf` | **润因**,解释滑入原位、毫不用力的那种懂 |
 | `iu` 因 | `kiuk` | **重因**,压死讨论的原因 |
 | `iu` 因 | `ʃiuh` | **空因**,弥散于一切处、内里中空的理由 |
-| `əu` 故 | `t'əuk` | **铁断**,结论咔哒锁死的体感 |
+| `əu` 故 | `t'əuk` | **铁断**，专作推证的强证形 |
 | `uə` 丧 | `luəɣ` | **温丧**,思念一个不会回来的确定的人 |
 | `uə` 丧 | `t'uəm` | **断丧**,一道不可逆的切断被封在身里 |
 
@@ -481,8 +481,8 @@ sə̄ŋ gə̀ɣ-i: ʔəʔ nə̄k də̄x-i:.
 | `dlí` | 想要 | to want |
 | `dlú` | 思 | to think of |
 | `zlá` | 舞,**把给出的那一段原样做出来** | to dance a set dance |
-| `mlə́` | 坐,**腰落在当中** | to sit |
-| `hwí` | 开,**让一处蒙着的空够得着** | to open |
+| `mlə́` | 坐稳，**腰落在当中** | to settle into a seat |
+| `hwí` | 开通，**让一处蒙着的空够得着** | to open up access |
 
 ### 大词：八个向量，两条轴
 
@@ -714,7 +714,7 @@ towards one another in a spirit of brotherhood.
 
 ## 卷末
 
-**四个槽。六个调。三种接法。十级教学词表 1628 条。**
+**四个槽。六个调。三种接法。十级教学词表 1709 条。**
 
 **一门语言，十万年的手上工夫，湖边的第一百个夏天。**
 

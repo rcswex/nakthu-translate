@@ -43,8 +43,8 @@
 
 ```
 〔一〕
-də̄x-xə̄p-hə̄p-nəm nā zə̄t, bə̄m-nə̄k-hə̄k-nəm nī smīm-ʃmēk,
-xə̄w-lə̄r-kə̄x tīt nā-və p'íp, nī-sə̄w tīm hə̄f-mlə̄ŋ.
+də̄x-xə̄p-hə̄p-nəm nā zə̄t, bə̄m-nə̄k-hə̄k-nəm nī smīm-ʃēk,
+xə̄w-lə̄r-kə̄x tīt nā-və p'íp, nī-sə̄w tīm hə̄f-mīŋ.
 prā-ɣə̄ʃ-hə̄p-nəm nā nī sə̄g-nə́m wə́b. nā nī hūŋ-ʔāiʔ.
 sə̣ʔ rūŋ, mə̄m-hə̄θ-vēr k'ə́s-e: də̄m.
 
@@ -57,11 +57,11 @@ nā frīm-smīs nī hlạ brú. dūk sét-hə́ ui: kả?!
 〔三〕
 nā-və grə̄d-nə́m wə́b-vlə́, bíd-vlə́. fə̣m srú mə̀, hə̄z mịn srú mə̀,
 də̄x-xə̄p-hə̄p-nəm gā-nə̄k-və hūs-nəm də̄x ui: mə̀.
-hə̄f-lə̄p-nəm, mə̄m-hə̄p-nəm də̄x-hə̄k pə̄t-nem dịs, də̄x-xə̄p-nəm də̄x-nə̄k-və dịs,
+hə̄f-lə̄p-nəm, mə̄m-hə̄p-nəm wīd pə̄t-nem dịs, də̄x-xə̄p-nəm də̄x-nə̄k-və dịs,
 prā-ɣə̄ʃ « də̄x-lə̃! » θụʔ. nā ʔəʔ nī t'ə̣b. θə̀s-nə̄k mə̀!
 
 〔四〕
-nā mām-mīs tīm sə̄g-nə́m klí, mə̄m-hə̄p-nəm nā nī sə̄g-nə́m wə́b,
+nā mām-mīs tīm sə̄g-nə́m díŋ, mə̄m-hə̄p-nəm nā nī sə̄g-nə́m wə́b,
 nā mām lēf-flə̄w θrə́, nī-wə̄p wép.
 mə̄m-hə̄p-nəm nə̄k ŋə̄n nā θíg. nā sə̀k-və-eu: vrə́ mə̀.
 nā-və-ʔāiʔ hūŋ də̄m. nā-və sə̣ʔ rūŋ, nā-və bíd-vlə́ ui:.
@@ -79,9 +79,9 @@ tīŋ-wə̄w-eu:, nā-və bíd-vlə́-lə́ iə:!
 
 ```
 〔一〕
-də̄x-xə̄p-hə̄p-nəm nā zə̄t, bə̄m-nə̄k-hə̄k-nəm nī smīm-ʃmēk,
+də̄x-xə̄p-hə̄p-nəm nā zə̄t, bə̄m-nə̄k-hə̄k-nəm nī smīm-ʃēk,
 路—旁〔在〕　我　急，食—屋〔在〕　你　心—暗
-xə̄w-lə̄r-kə̄x tīt nā-və p'íp, nī-sə̄w tīm hə̄f-mlə̄ŋ.
+xə̄w-lə̄r-kə̄x tīt nā-və p'íp, nī-sə̄w tīm hə̄f-mīŋ.
 沙—玻璃　一　我—们　隔，你—眼　二　轻—悲
 prā-ɣə̄ʃ-hə̄p-nəm nā nī sə̄g-nə́m wə́b. nā nī hūŋ-ʔāiʔ.
 信号—火—旁〔在〕　我　你　紧〔照〕　抱。我　你　深—爱
@@ -103,13 +103,13 @@ nā-və grə̄d-nə́m wə́b-vlə́, bíd-vlə́. fə̣m srú mə̀, hə̄z m�
 我—们　猛〔照〕　抱·互，吻·互。歇·事　需　不，气　吸·事　需　不
 də̄x-xə̄p-hə̄p-nəm gā-nə̄k-və hūs-nəm də̄x ui: mə̀.
 路—旁〔在〕　看—人—们　远〔往〕　去　应　不
-hə̄f-lə̄p-nəm, mə̄m-hə̄p-nəm də̄x-hə̄k pə̄t-nem dịs, də̄x-xə̄p-nəm də̄x-nə̄k-və dịs,
+hə̄f-lə̄p-nəm, mə̄m-hə̄p-nəm wīd pə̄t-nem dịs, də̄x-xə̄p-nəm də̄x-nə̄k-və dịs,
 轻—雨〔在〕，身—旁〔在〕　车　鸟〔像〕　过·成，路〔在〕　行人—们　过·成
 prā-ɣə̄ʃ « də̄x-lə̃! » θụʔ. nā ʔəʔ nī t'ə̣b. θə̀s-nə̄k mə̀!
 信号—火　« 去·催！ »　说。我　和　你　剩。别—人　无
 
 〔四〕
-nā mām-mīs tīm sə̄g-nə́m klí, mə̄m-hə̄p-nəm nā nī sə̄g-nə́m wə́b,
+nā mām-mīs tīm sə̄g-nə́m díŋ, mə̄m-hə̄p-nəm nā nī sə̄g-nə́m wə́b,
 我　自己—臂　二　紧〔照〕　拉，身—旁〔在〕　我　你　紧〔照〕　抱
 nā mām lēf-flə̄w θrə́, nī-wə̄p wép.
 我　自己　湿—薄衫　穿过，你—皮　贴
@@ -181,11 +181,11 @@ tīŋ-wə̄w-eu:, nā-və bíd-vlə́-lə́ iə:!
 
 ### 5.2　先隔开，再抱紧
 
-一张玻璃两头，街边是 `zə̄t`，急。屋内是 `smīm-ʃmēk`，心里暗。也可让两个人各说一声 `θəok` 和 `loəɣ`。这一头，胸口空落落地压着。那一头，余温还在，惦记着什么又说不出来。两声的元音方向正好相反。
+一张玻璃两头，街边是 `zə̄t`，急。屋内是 `smīm-ʃēk`，心里暗。也可让两个人各说一声 `θəok` 和 `loəɣ`。这一头，胸口空落落地压着。那一头，余温还在，惦记着什么又说不出来。两声的元音方向正好相反。
 
 `xə̄w-lə̄r-kə̄x tīt` 是一片沙玻璃。隔开两个人，用 `p'íp`，撤去这一片便可以相通。若换成 `p'āʔ`，路就永远断了。歌里下一行两个人已在同一盏信号灯下。
 
-「一片」「两眼」在同一行，各把数放在后面。`nī-sə̄w tīm` 作主语，后接 `hə̄f-mlə̄ŋ`，一点悲色。眼前这双眼睛属于谁，原作留有余地。译本承接上一行的「你」。
+「一片」「两眼」在同一行，各把数放在后面。`nī-sə̄w tīm` 作主语，后接 `hə̄f-mīŋ`，一点悲色。眼前这双眼睛属于谁，原作留有余地。译本承接上一行的「你」。
 
 ### 5.3　两声千
 
@@ -228,7 +228,7 @@ tīŋ-wə̄w-eu:, nā-və bíd-vlə́-lə́ iə:!
 | 场面 | 可在《词典》查 |
 |---|---|
 | 敢与诺 | `brú`、`ʔạiʔ`、`ɣə̣s`、`ʔūm`、`frīm-smīs`、`hlạ` |
-| 玻璃两边 | `bə̄m-nə̄k-hə̄k`、`xə̄w-lə̄r-kə̄x`、`p'íp`、`hə̄f-mlə̄ŋ`、`prā-ɣə̄ʃ` |
+| 玻璃两边 | `bə̄m-nə̄k-hə̄k`、`xə̄w-lə̄r-kə̄x`、`p'íp`、`hə̄f-mīŋ`、`prā-ɣə̄ʃ` |
 | 热浪与冷雨 | `mə̄m-hə̄θ-vēr`、`ɣə̄h-lə̄p`、`lə̄p-lə̄n`、`ɣə̄ɣ-lə̄w`、`tūŋ-klīŋ`、`ŋə́s` |
 | 街上的人 | `sét`、`gā-nə̄k`、`də̄x-nə̄k`、`dịs`、`t'ə̣b`、`θíg`、`vrə́` |
 | 近在身旁 | `mīs`、`lēf-flə̄w`、`wép`、`wə́b`、`bíd`、`bīd`、`-vlə́`、`fə́m` |
