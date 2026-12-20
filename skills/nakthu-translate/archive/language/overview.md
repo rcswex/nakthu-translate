@@ -42,7 +42,7 @@
 | Morphology: one syllable = one grid point, four slots | 形态：**一格一音节**，一个音节四个槽 |
 | Combination: compound, register prefix, zero-tone clitic | 组合：**复合 · 语域前缀 · 零调附着**，**没有第四种** |
 | Signature: every assertion can be asked for its source; evidentials mark it where it matters | 特点：**断言要交代得出来路** |
-| **1,709 teaching entries** in ten levels | 《分级词典》从普通《词典》选出 **1709 条**，分十级与《十课》合读。文学、历法和汉字查译用词各取有代表性的例子 |
+| **1,713 teaching entries** in ten levels | 《分级词典》从普通《词典》选出 **1713 条**，分十级与《十课》合读。文学、历法和汉字查译用词各取有代表性的例子 |
 
 ### English narration
 
@@ -52,7 +52,9 @@ Nakthu was not built word by word. It was built by running a sandbox: a fifty-pe
 
 A syllable is a grid point with four slots: onset, nucleus, coda, tone. Vowels are arranged on two axes, reachable or not, specified or not, rather than by tongue position. Tone is an operation, not a lexical accident: naming, malfunction, execution, question, emergency, completion. Words combine in exactly three ways, and every combination is written with a hyphen, so a multisyllabic form without a hyphen is a typo, not a word.
 
-Below: numbers, the grid, the two axes, the six tones, the three joins, the `/a/` shift, the register clitic, evidentials, seat-frames, the eight greetings, core vocabulary, seven literary registers, and finally Article 1 of the Universal Declaration of Human Rights.
+Take a cup. To say there is a cup on the table, give the place first, then name the cup. To settle whether there really is such a cup, say `wīh u:.` Only when existence itself becomes the subject of discussion do you need `θām`. Lengthen the vowel and the question changes. What is the cup in itself? `wīh-θā:m`.
+
+The sections below introduce numbers, the sound grid, the six tones, word formation, evidentials, the eight greetings and everyday speech. Seven samples of literary styles follow, then Article 1 of the Universal Declaration of Human Rights.
 
 ---
 
@@ -238,23 +240,35 @@ Below: numbers, the grid, the two axes, the six tones, the three joins, the `/a/
 
 **这是这门语言的签名，也是那个文明的第一次解锁。**
 
-`/a/` 是零限定：**不落在任何一个具体对象上**。于是把一个词的韵核换成 `a`，那个词就从它所指的那样东西上被摘了下来,**从「这一件」变成「这一格」**。
+`/a/` 取零限定。眼前有刃、有刻点。拿走那把刃，刻下的字还认得出来。擦掉那个点，做事所向的目标还说得出。沿着这条路，听一听一件东西怎样给一个概念留下声音。
 
 | 基础形 | 义 | `/a/` 形 | 义 | 再一步 |
 |---|---|---|---|---|
 | `tə̄k` | **刃** | `tāk` | **字** | `tā:k` **经** |
 | `tə̄t` | **点** | `tāt` | **标**,目标 | |
-| `kə̄x` | **石** | `kāk` | **基**,根基 | |
+| `kə̄x` | **石** | `kāx` | **质**，材料的质地 | |
+| `kə̄k` | **重实物** | `kāk` | **基**，根基 | |
 | `kə̄l` | **骨** | `kāl` | **承**,承重那一格 | `kāl-nə̄k` **男** · `kāl-nāk` **男性** |
 | `lə̄m` | **乳** | `lām` | **哺**,哺育那一格 | `lām-nə̄k` **女** · `lām-nāk` **女性** |
-| `mə̄m` | **身** | `mām` | **自**,自身 | |
+| `mə̄m` | **身** | `mām` | **自**，指回自己 | |
+| `θə̄m` | **件**，一件东西 | `θām` | **存**，存在 | `θā:m` **本**，物自体 |
 | `nə̄k` | **人**（这一副身子） | `nāk` | **人**（那一格） | |
 | `hə̄h` | **腔**,空着的地方 | `hāh` | **余**,余地，尚可展开的可能 | |
 | `mə̄x` | **痛** | `māx` | **苦**,痛苦 | |
 
-**三条读得出来的东西。**
+**先拿一只杯子试一试。**
 
-<strong>其一 · 一个文明把它的刀写成了它的经，而它只动了四个槽里的一个。</strong>刃 → 字 → 经：起首没动，韵尾没动，调没动，只有韵核走了两步。
+桌上有杯子，`tə̄b-hə̄t-nəm wīh.` 有人问，画里那只杯子真有么？拿出原物，说 `wīh u:.` 确有这么一只。汉语两次用「有」，梦天语头一句先报地点，第二句在杯子后面落下 `u:`。日常的「有」始终不单独立词。
+
+后来，人们才把问题本身写在纸上。`wīh-θām`，这只杯子的存在。拿出实物，争论或许就到此为止。有人在 `ā` 后添了一笔，`wīh-θā:m`，这只杯子自身。它向我显出这个样子，向你显出另一个样子。撇开你我，它本身怎样？念长了，换了所问。
+
+读到 `mām` 时，找一找做这件事的是谁。`nā mām vrə̣.` 我答了我自己。这里的「自己」跟着「我」走。
+
+**回头看表，另有三处值得听。**
+
+**其一，刃、字、经。** `tə̄k`、`tāk`、`tā:k`，只有韵核走了两步。再拿两块一样重的石头，摸一摸新磕开的地方。一块粗，一块细。`kā θə̀s mə̀. kāx θə̀s.` 质量相同，质地有别。掂在手里，抽出重，读 `kā`。留住末尾的 `x`，颗粒还在指下，读 `kāx`。换一块木头或一片陶，仍能问它的质地。
+
+把石头垫在柱下。能承重，靠它沉而实，取这一层，读 `kə̄k`。从这里才换出 `kāk`，根基。把 `kə̄x、kāx` 和 `kə̄k、kāk` 分两遍读，每一遍都守住末尾那一声。
 
 **其二 · 性别是一条三步的梯度，一步一个 `/a/`。**
 
@@ -265,11 +279,11 @@ kə̄l-nə̄k（父）→ kāl-nə̄k（男）→ kāl-nāk（男性）
 
 <strong>三步只动两个槽:前位的韵核，和中心语的韵核，一步一个 `a`。</strong>第一下把那个词从身体上摘下来，第二下把那个词从这个人身上摘下来。
 
-**而梯度一排出来，表上就空了一角。**`*lə̄m-nāk` 逐槽读是「用一样具体的器官去限定一整格人」,四个槽都合法，拼得出来，**而这门语言必须拼不出来**：填上它，梯度那一条当场作废。
+**表上有一角留空。** `*lə̄m-nāk` 的音节都能拼。说到整一类人，前一节要先走到 `lām` 哺，才和 `nāk` 人相接。拿身体的一部分直接去限定整一类人，越过了这一步。
 
-> **「性别不由身子定义」在这门语言里不是一句主张，是表上一个空着的格点。**
+> **「性别不由身子定义。」** 从 `lə̄m` 到 `lām`，先从乳听出哺，再从一个人说到一类人。
 
-<strong>其三 · 这一格的空缺，就是那个文明的全部剧情。</strong>十万年里没有 `/a/`，所以没有「概念」这一层;`/a/` 一开，一百年走完了别人十万年没走的路。
+**其三，词有先后。** 刻点和器物早就摸得到，拿笔争论杯子的存在却要晚得多。同一个 `a` 格，能说出口的那一天和人们真正用上它的那一天，可以隔得很远。
 
 ---
 
@@ -374,15 +388,13 @@ sə̄ŋ gə̀ɣ-i: ʔəʔ nə̄k də̄x-i:.
 | 7 | 没关系／我没事 | `gə̀ɣ mə̀.` | 否定式 |
 | 8 | 谢 | `ā:-nəm.` | 域声明 |
 
-**第 7 句值得看一眼。**`gə̀ɣ`（坏）载调 2，而调 2 是一次操作,它相对的那个调 1 取值「完好」**没有立条**。
+**听第七句。** 杯子跌在地上，捡起来说 `gə̀ɣ mə̀.` 没坏。人跌了一跤，站起身也能这么说，宽的是别人的心。若把杯子拿去盛水，盛得住，合乎用处，才有一声 `t'ə́s.` 准。
 
-> **理由是认识论的：完好不是一个验得出来的状态，是一个没有验出异常的状态。**
-> **卡尺量不出「好」，只量得出「没有偏差」。**
-> **所以这门语言不说「我很好」，它说「没坏」。**
+同一个杯子还可以引出 `ʔāeʔ` 美。到新纪元后期，兼评准和美说 `t'āes.` 好。要是有人请你替他递过去，你答应的是另一声「好」，`ʔə̄m.`。
 
 ### 十一 · 二 · 应答族：说出即完成
 
-**九枚述行叹词。不描述世界，说出即完成,一个诺在出口的那一瞬成立。**
+**六个常式，五个喊式。** 听到一件托付，`ʔēm.` 留一点时间给自己想。说 `ʔə̄m.`，从这一声起，事就落在你身上。
 
 | 梦天语 | 中文 | English |
 |---|---|---|
@@ -393,8 +405,10 @@ sə̄ŋ gə̀ɣ-i: ʔəʔ nə̄k də̄x-i:.
 | `ʔām` | **圣诺**,礼仪级、宪法级的一诺：婚约、表决、启航。 | The solemn undertaking. |
 | `ʔōm…` | 我听到了，但还答不上来。 | I hear you, but I can't answer yet. |
 
-> **`ʔōm…` 是全语唯一一条词与记号强制搭配的词条:那个省略号是词的一部分。**
-> **它是一张欠条，不是一个答案。**
+照表从上往下，试着喊前五行。`ʔêm!` 听见了！`ʔîm!` 对！`ʔə̂m!` 我接！`ʔûm!` 我担！`ʔâm!` 我立这个诺！最后一行停下来。
+
+> **迟认 `ʔōm…` 没有叫喊调。** 省略号要留下。这一回轮到你说话，说过了，下一声仍要由你来接。
+> 还记得在路上喊熟人的 `ʔâ!` 吗？听到 `ʔâm!`，留心收尾时合上的两片唇。
 
 ### 十一 · 三 · 几句日常
 
@@ -527,7 +541,7 @@ sə̀ʔ. t'ə́s. də̄m.
 > 不对。手上再过一遍。磨。
 > 停。准了。成。
 
-三声 `tə̄k`“刃”，同一把刃还在手上磨。首行两声 `gə́s`，看的也还是开头那块石头。六行都不挂判据。
+第三行的「好」，手上验过就能说，读 `t'ə́s` 准。第六行磨完再验，仍是这一声。中间三声 `tə̄k`「刃」，同一把刃还在手上磨。首行两声 `gə́s`，验的也还是开头那块石头。六行都不挂判据。
 
 ### 二 · 记账语　〔第二阶 · 新纪元第 12 年成形〕
 
@@ -659,7 +673,7 @@ lə̄s-θə̄x-hə̄t-nəm nə̄k tīt.
 **先听一个人出生，再听许多人怎样相待。** 四行译文里，第二行要停两次。前一句说我们怎样待人，后一句说人人的权利相同。
 
 ```
-wā-nə̄k pə̣g rīŋ, mām-slá-krə̄k níg.
+wā-nə̄k pə̣g rīŋ, mām-slá-krə̄k wā-nə̄k níw.
 wā-nə̄k níŋ-hə́ ui:. wā-nə̄k-krə̄k və̣n.
 wā-nə̄k θə̄m-gə́s-zə̄ ʔəʔ mām-gə́s-smīm nín.
 nə̄k-və lə̄m-və̄l-nə̄k-nə́m víf-vlə́ ui:.
@@ -668,7 +682,7 @@ nə̄k-və lə̄m-və̄l-nə̄k-nə́m víf-vlə́ ui:.
 **逐字**
 
 ```
-每一人　出生〔已成〕　从此起，自己-决定-权　有。
+每一人　出生〔已成〕　从此起，自己-决定-权　每一人　归属。
 每一人　敬重-受　应。每一人-权　同。
 每一人　事物-查验-本领　并　自身-查验-心　领受。
 人们　乳-共-人-照　相待-互　应。
@@ -703,7 +717,7 @@ towards one another in a spirit of brotherhood.
 | 自由 | `mām-slá-krə̄k` | `slá` 拿定主意，做主的是自己。若只说还可周旋的余地，用 `hāh`。 |
 | 平等 | `və̣n` | 先说清在哪一方面，再说同。平分东西可以说 `tə̄m`，这里说的是权利相同。 |
 | 尊严 | `nāk-níŋ-hə̄` | 人之为人所应受的敬重。译文把名词打开来，逐人说 `níŋ-hə́ ui:.` 应受敬重。职位的高低、年岁的长幼都不改变这个意思。 |
-| 权利 | `krə̄k` | 一个人据以主张、作决定的权利。只问有没有人许可，用 `t'ás`。 |
+| 权利 | `krə̄k` | 把权利说在前，承受这权利的人说在后，`níw` 归属。说「有」时先辨归谁，问谁准许则用 `t'ás`。 |
 | 理性、良心 | `θə̄m-gə́s-zə̄`、`mām-gə́s-smīm` | 一个查外物，一个查自己。理性收到能做这件事的本领上，良心落到人心上。 |
 | 兄弟关系的精神 | `lə̄m-və̄l-nə̄k-nə́m` | 手足之间能怎样待彼此，照样待旁人。这里 `-nə́m` 要读出调 3。 |
 
@@ -714,12 +728,12 @@ towards one another in a spirit of brotherhood.
 
 ## 卷末
 
-**四个槽。六个调。三种接法。十级教学词表 1709 条。**
+**四个槽。六个调。三种接法。十级教学词表 1713 条。**
 
 **一门语言，十万年的手上工夫，湖边的第一百个夏天。**
 
-> `nā pə̣g rīŋ, dīk níg.`　我生来就有这样东西。
-> `dīk, θə̄m kə̉?`　那是什么？
+> `nā pə̣g rīŋ, dīk nā níw.`　从出生起，这一件就属于我。
+> `dīk, θə̄m kə̉?`　这一件是什么？
 
 ---
 

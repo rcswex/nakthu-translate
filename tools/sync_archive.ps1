@@ -31,7 +31,7 @@ $map = [ordered]@{
   "梦天语（Nakthu）：一门旨在加速人类进步的造语.md"     = "main-book.md"
   "梦天语（Nakthu）文学与翻译汇编【上册】.md"           = "compendium.md"
   "_grammar_book\梦天语词法手册.md"                     = "_grammar_book\grammar-handbook.md"
-  # 文库三十三篇，英文名与网站 read/ 下各页相同
+  # 文库三十四篇，英文名与网站 read/ 下各页相同
   "literature\Surround Us Lord_梦天语译.md"             = "literature\surround_us_lord.md"
   "literature\サバ缶_梦天语译.md"                       = "literature\canned_mackerel.md"
   "literature\义勇军进行曲_梦天语译.md"                 = "literature\march_of_the_volunteers.md"
@@ -60,6 +60,7 @@ $map = [ordered]@{
   "literature\萤火虫_梦天语译.md"                       = "literature\fireflies.md"
   "literature\遇到_梦天语译.md"                         = "literature\encounter.md"
   "literature\道_梦天语哲学经典选段（原创）.md"         = "literature\the_way.md"
+  "literature\论当下的年轻人_梦天语学术散文（原创）.md"   = "literature\on_the_young_of_today.md"
   "literature\野外急救与突发状况行动_梦天语译.md"       = "literature\wilderness_first_aid.md"
   "literature\雨中的故事_梦天语译.md"                   = "literature\a_story_in_the_rain.md"
   "literature\静女_梦天语译.md"                         = "literature\the_quiet_maiden.md"

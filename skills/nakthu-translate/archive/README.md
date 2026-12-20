@@ -4,7 +4,7 @@
 This directory is the **self-contained snapshot of the Nakthu archive** bundled with the skill.
 
 - 快照日期 / Snapshot: 2026-12-19
-- 来源 / Source: 创制者的活档案 `language/`（《词典》8,694 条，《分级词典》从中选 1,709 条，《汉字—梦天语词典》6,763 个字头）
+- 来源 / Source: 创制者的活档案 `language/`（《词典》8,687 条，《分级词典》从中选 1,713 条，《汉字—梦天语词典》6,763 个字头）
 - 项目主页 / Project site: <https://rcswex.github.io/nakthu/>
 
 | 文件 | 内容 |
@@ -19,7 +19,7 @@ This directory is the **self-contained snapshot of the Nakthu archive** bundled 
 | `language/overview.md`（语言概况）· `greetings.md`（寒暄与应对语定稿）· `verb-endings.md`（动词的收尾） | 概况、寒暄、动根与收尾 |
 | `language/ten-lessons.md`（十课通稿）· `intro-lesson.md`（绪论课）· `provisional-ledger.md`（临时词账） | 教材；词账是第九课供试读的二十六个音节 |
 | `language/key-to-words.md`（《字钥》梦天语语法口诀）· `jokes.md`（梦天语笑话集） | 口诀与注疏；笑话二十则 |
-| `language/literature/` | 文库三十三篇，见下表 |
+| `language/literature/` | 文库三十四篇，见下表 |
 
 ### 文库 / Library
 
@@ -46,6 +46,7 @@ This directory is the **self-contained snapshot of the Nakthu archive** bundled 
 | `march_of_the_volunteers.md` | 义勇军进行曲 |
 | `my_lifelong_companion.md` | 家后 |
 | `myself_and_i.md` | 我与自身（语料） |
+| `on_the_young_of_today.md` | 论当下的年轻人（学术散文，原创） |
 | `philosophical_fragments.md` | 梦天语哲理句辑 |
 | `song_of_the_fish.md` | 鱼歌 |
 | `song_of_the_great_northern_wilderness.md` | 北大荒人的歌 |
